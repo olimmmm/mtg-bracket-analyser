@@ -1,0 +1,34 @@
+{
+  "name": "mtg-bracket-analyzer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "prepare-deck": "tsx scripts/prepare-deck.ts",
+    "assemble-synth": "tsx scripts/assemble-synth.ts",
+    "validate-report": "tsx scripts/validate-report.ts",
+    "sync-game-changers": "tsx scripts/sync-game-changers.ts",
+    "plot-decks": "tsx scripts/plot-all-decks.ts",
+    "export-pdf": "tsx scripts/export-pdf.ts"
+  },
+  "dependencies": {
+    "jspdf": "^4.2.1",
+    "plotly.js-gl3d-dist-min": "^4.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^6.0.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.8.3",
+    "vite": "^8.4.5",
+    "vitest": "^3.2.4"
+  }
+}

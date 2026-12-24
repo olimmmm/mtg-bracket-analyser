@@ -1,0 +1,1401 @@
+{
+  "id": "fourteenth-doctor-adric",
+  "deckHash": "bcf4277a27fee41f",
+  "runNumber": 2,
+  "scaleMax": 12,
+  "createdAt": "2026-12-22T21:28:25.783Z",
+  "deckName": "Fourteenth Doctor & Adric",
+  "sourceType": "paste",
+  "mode": "local-native",
+  "commanders": [
+    {
+      "name": "The Fourteenth Doctor",
+      "manaCost": "{R/G}{W}{U}",
+      "typeLine": "Legendary Creature — Time Lord Doctor",
+      "colorIdentity": [
+        "G",
+        "R",
+        "U",
+        "W"
+      ],
+      "artCropUri": "https://cards.scryfall.io/art_crop/front/8/b/8b8a78cf-ee6c-4852-9651-eeaa634daaa1.jpg?1783913387",
+      "imageUri": "https://cards.scryfall.io/normal/front/8/b/8b8a78cf-ee6c-4852-9651-eeaa634daaa1.jpg?1783913387"
+    },
+    {
+      "name": "Adric, Mathematical Genius",
+      "manaCost": "{1}{U}",
+      "typeLine": "Legendary Creature — Human Artificer",
+      "colorIdentity": [
+        "U"
+      ],
+      "artCropUri": "https://cards.scryfall.io/art_crop/front/1/f/1f290a17-699e-420d-8322-3e28300a0d2e.jpg?1783914673",
+      "imageUri": "https://cards.scryfall.io/normal/front/1/f/1f290a17-699e-420d-8322-3e28300a0d2e.jpg?1783914673"
+    }
+  ],
+  "colorIdentity": [
+    "W",
+    "U",
+    "R",
+    "G"
+  ],
+  "verdict": {
+    "officialBracket": 2,
+    "officialBracketName": "Battlecruiser",
+    "typicalBracket": 2,
+    "ceilingBracket": 3,
+    "bandLabel": "B2 → B3",
+    "playstyle": "Linear",
+    "tldr": "An upper Bracket 2 (Battlecruiser) four-color combat engine that uses stifles, mass phasing, and combat-ending tricks to keep myriad tokens permanently, capable of spiking into Bracket 3 (Clash) territory on unanswered draws. Zero Game Changers, zero combos, zero haste enablers, and a top-heavy barbell curve keep its typical clock grounded at Turns 7–9 despite crisp early ramp and fixing.",
+    "calibrationNuance": "Its Bracket 3 ceiling comes from exponential myriad snowballs when threats survive a full turn cycle, placing it right in the natural overlap between upper Bracket 2 and Bracket 3 tables."
+  },
+  "coordinates": {
+    "typical": {
+      "velocity": 3.4,
+      "reliability": 4,
+      "rudeness": 3
+    },
+    "ceiling": {
+      "velocity": 5.8,
+      "reliability": 6,
+      "rudeness": 5
+    },
+    "spanMagnitude": 3.71
+  },
+  "identityAndWhimsy": {
+    "deckIdentity": "This is a WURG combat-synergy deck built around turning temporary myriad and attack-generated token copies into permanent creatures using stifle effects, phase-out spells, and combat- or turn-ending tricks. With zero other Doctors in the 99, The Fourteenth Doctor serves strictly as a four-color companion enabler for Adric, Mathematical Genius (while also acting as a four-color permanent for Bloom Tender and Faeburrow Elder).",
+    "gamePlanArc": "Early turns deploy one-mana dorks like Birds of Paradise and Delighted Halfling alongside setup pieces such as Adric, Mathematical Genius, Sundial of the Infinite, Dolmen Gate, or Reconnaissance. Because the list runs zero haste enablers, midgame four- to six-mana myriad threats like Conclave Evangelist, Elturel Survivors, and Battle Angels of Tyr must survive a full turn cycle before attacking. Once an attacker untaps, the deck dodges the end-of-combat exile trigger with a held-up trick and multiplies its permanent copies across the next two or three combat steps.",
+    "primaryWinConditions": [
+      "Exponential combat snowballs by permanently keeping myriad and copy tokens from Conclave Evangelist, Elturel Survivors, Nacatl War-Pride, Battle Angels of Tyr, and Herald of the Host.",
+      "One-sided board swings using Season of Weaving (bouncing all nontoken nonland permanents while your permanent token copies stay behind) or fused Gallifrey Falls // No More to clear blockers.",
+      "Value-driven combat-damage engines like Ohran Frostfang, Professor Hulk, and Aerial Extortionist—plus Auton Soldier turning high-impact creatures into nonlegendary myriad factories—grinding down the table over multiple combats."
+    ],
+    "signatureSynergies": [
+      {
+        "cards": [
+          "Conclave Evangelist",
+          "Sundial of the Infinite",
+          "Mandate of Peace",
+          "Merciful Mandate"
+        ],
+        "note": "Letting myriad's delayed exile trigger go on the stack at end of combat (after damage) and answering it with Sundial of the Infinite, Mandate of Peace, or Merciful Mandate exiles the trigger so the tokens stay permanently—and the two Mandates preserve your postcombat main phase. Kept copies of Conclave Evangelist rapidly compound across subsequent combats."
+      },
+      {
+        "cards": [
+          "Adric, Mathematical Genius",
+          "Omen Hawker",
+          "Clever Concealment",
+          "Consign to Memory"
+        ],
+        "note": "Omen Hawker covers most of Adric's ability cost to double fetchlands or myriad triggers, and Adric can sacrifice himself to counter a single delayed exile trigger. Clever Concealment phases out tokens before the exile trigger resolves, while replicated Consign to Memory stifles multiple separate triggers at once."
+      },
+      {
+        "cards": [
+          "Auton Soldier",
+          "Dolmen Gate",
+          "Reconnaissance",
+          "Season of Weaving"
+        ],
+        "note": "Dolmen Gate and Reconnaissance keep non-hasty myriad attackers safe from lethal blockers (with Reconnaissance also untapping survivors after combat damage). Auton Soldier copies top threats like Aerial Extortionist or Marang River Regent // Coil and Catch as nonlegendary myriad engines, setting up a lopsided Season of Weaving reset."
+      }
+    ],
+    "petCards": [
+      "Mandate of Peace",
+      "Merciful Mandate",
+      "Omen Hawker",
+      "Nacatl War-Pride"
+    ],
+    "restraintNotes": [
+      "Runs zero Game Changers, zero infinite combos, and zero self-extra-turn lines (Perch Protection gifts an extra turn to an opponent), committing strictly to fair combat wins.",
+      "Includes zero haste enablers and no sudden Overrun finishers, keeping every four- to six-mana threat telegraphed for a full turn cycle.",
+      "Keeps spot removal and tutors minimal—relying on Path to Exile as the lone cheap creature removal spell and slow sorceries Wargate and Bring to Light—while skipping generic low-cost draw engines and stax."
+    ],
+    "whimsySummary": "This is a creative, rules-savvy brew built around a genuine mechanical niche rather than four-color goodstuff. Pairing offbeat combat-ending instants and ability-only mana with a Doctor-less Fourteenth Doctor gives the deck a distinct identity while deliberately holding back staples, haste, and combos."
+  },
+  "lensBreakdown": {
+    "velocity": {
+      "typicalScore": 3.4,
+      "ceilingScore": 5.8,
+      "speed": "Typical draws ramp into four- to six-mana non-hasty threats on Turns 3–4, stick their first wave of tokens on Turns 5–6, and threaten table lethal around Turns 7–9 (with a single elimination possible a turn earlier). Nut draws off Sol Ring or layered dorks into unanswered Conclave Evangelist, Elturel Survivors, or Nacatl War-Pride can close by Turns 6–7.",
+      "suddenness": "Kills are heavily telegraphed and cannot materialize from an empty board because the list runs zero haste enablers and zero combos. Virtually every payoff must survive a full turn cycle to attack, pair with a separate timing trick to keep its tokens, and then untap again to end the game.",
+      "interaction": "Early tempo interaction is narrow: Path to Exile is the only cheap targeted creature removal spell, while cheap instants like Consign to Memory and Mandate of Peace primarily exist to dodge your own exile triggers. Holding up four- to six-mana interaction like Discontinuity or Sublime Epiphany directly slows the deck's top-heavy deployment.",
+      "summary": "Fast one-drop ramp gives the deck energetic openings, but nine tapped or slow-fetch lands, zero haste, and multi-piece combat setup keep its typical clock firmly in Battlecruiser territory. Left unchecked, exponential token multiplication lets ceiling draws surge to Clash speed.",
+      "keyCards": [
+        "Conclave Evangelist",
+        "Elturel Survivors",
+        "Auton Soldier",
+        "Sundial of the Infinite",
+        "Sol Ring"
+      ]
+    },
+    "reliability": {
+      "typicalScore": 4,
+      "ceilingScore": 6,
+      "recoveryStickiness": "Four-color land fixing is strong, yet engine stickiness is fragile: without cheap unconditional draw engines, card refill depends on five- and six-mana plays or connecting in combat with Ohran Frostfang and Broodbirth Viper. Graveyard recovery rests almost entirely on six-mana Sun Titan and Angel of Indemnity, so an early wipe that clears mana dorks can strand heavy hands.",
+      "protection": "Board-wipe resilience is a real strength thanks to five phasing instants—Clever Concealment, Galadriel's Dismissal, March of Swirling Mist, Gallifrey Falls // No More, and Perch Protection—plus Dolmen Gate and Reconnaissance in combat. Stack protection is thinner and conditional, and burning phasing spells proactively to save myriad tokens often leaves shields down afterward.",
+      "consistency": "A pronounced barbell curve—dense one-drop dorks and niche tricks paired with two dozen five- and six-drops across a thin three- and four-mana core—creates noticeable variance when dorks die or only half of the attacker-plus-trick pairing shows up. With a Doctor-less Fourteenth Doctor and a fragile two-drop Adric, Wargate and Bring to Light carry much of the deck's consistency.",
+      "summary": "Clean land fixing keeps the chassis running smoothly across four colors, but the actual combat engine is vulnerable to early dork wipes, scarce early draw, and A+B+C draw dependencies. When mana creatures survive and phasing protection lines up with combat draw, the board becomes surprisingly sticky.",
+      "keyCards": [
+        "Clever Concealment",
+        "Dolmen Gate",
+        "Reconnaissance",
+        "Wargate",
+        "Sun Titan"
+      ]
+    },
+    "rudeness": {
+      "typicalScore": 3,
+      "ceilingScore": 5,
+      "overhead": "Bookkeeping overhead is elevated for a combat list due to heavy fetchland shuffling, myriad generating non-identical copies across three opponents, Adric doubling triggers, and exponential token math from Conclave Evangelist and Nacatl War-Pride.",
+      "disruption": "Proactive denial is minimal—there are zero stax pieces, no mass land denial, no discard or edict loops, and no repeatable board locks. Table friction comes mainly from combat-linked disruption like Hammers of Moradin tapping blockers, Aerial Extortionist exiling permanents, or a one-sided Season of Weaving.",
+      "readability": "While the win condition sits visibly on the battlefield, stack timing is rules-dense: opponents must track end-of-combat delayed exile triggers countered by Adric or Consign to Memory, combat-ending tricks like Mandate of Peace, and pre-resolution phasing windows.",
+      "summary": "Systemic disruption stays low because the deck wins through fair combat with minimal removal and zero stax or locks. Friction comes mostly from rules complexity and token tracking, spiking only when permanent myriad copies of Aerial Extortionist or Marang River Regent // Coil and Catch start stacking.",
+      "keyCards": [
+        "Aerial Extortionist",
+        "Hammers of Moradin",
+        "Season of Weaving",
+        "Mandate of Peace",
+        "Discontinuity"
+      ]
+    },
+    "floorVsCeilingSummary": "The floor-to-ceiling band is fairly wide: rough draws stall when dorks get wiped or hands mix stranded five- and six-drops with exile tricks and no attacker, while ceiling draws pair fast ramp with permanent doubled myriad copies of Conclave Evangelist, Elturel Survivors, or Auton Soldier backed by mass phasing.",
+    "focusAndCohesion": {
+      "level": "Stretched",
+      "headline": "Unified Myriad Concept Stretched by a Top-Heavy Barbell Curve",
+      "diplomaticNote": "The list commits cleanly to one creative game plan—making myriad and temporary attack tokens permanent via timing tricks—supported by a smooth four-color mana chassis. Even so, jumping from fragile one-drop dorks to two dozen five- and six-drops across an A+B+C combat engine widens the gap between its explosive ceiling and clunkier draws."
+    },
+    "cardQualityNote": "Outside of the tuned fetch-and-shock land base and classic green one-drop dorks, card selection is organically driven by the myriad-keeping theme rather than ruthless staples, favoring narrow trigger stifles and combat-ending tricks over generic draw and spot removal.",
+    "manaFixingNote": "The 39-land base of fetchlands, shocklands, and rainbow lands meaningfully raises the four-color fixing floor for double-pipped top-end spells without inflating explosive speed, as nine tapped or slow-fetch lands moderate early tempo and Sol Ring is the sole fast-mana rock."
+  },
+  "streamTensions": [
+    {
+      "severity": "tension",
+      "title": "Battlecruiser Floor vs. Clash Snowball Ceiling",
+      "detail": "Pairing dense one-mana ramp and clean fixing with nearly two dozen five- and six-mana non-hasty threats creates real game-to-game variance. Draws where dorks get swept or only half of the myriad-plus-trick pairing arrives play squarely at Battlecruiser pace, whereas unchecked hands with Conclave Evangelist or Auton Soldier snowball at Bracket 3 Clash speed."
+    },
+    {
+      "severity": "tension",
+      "title": "Fair Combat Plan with Rules-Heavy Stack Windows",
+      "detail": "The deck wins strictly through telegraphed combat with minimal removal and zero stax, yet keeping myriad tokens via end-of-combat phasing, Mandate of Peace, Sundial of the Infinite, or Adric stifles hinges on subtle timing windows. A brief pregame heads-up on how the exile-skipping tricks work keeps tables prepared for sudden exponential combat swings."
+    }
+  ],
+  "rulesSummary": {
+    "hardFloor": 2,
+    "hardFloorLabel": "Bracket 1–2 (Exhibition / Battlecruiser)",
+    "floorReasons": [
+      "Zero Game Changers, zero Permanent Fast Mana GCs, zero definite 2-card combos, no MLD, and no multiple extra-turn intent detected."
+    ],
+    "gameChangers": [],
+    "permanentFastManaCount": 0,
+    "totalGameChangerCount": 0,
+    "hasSolRing": true,
+    "combos": {
+      "twoCardDefinite": [],
+      "twoCardArguable": [],
+      "threePlusCard": [],
+      "totalFound": 0,
+      "source": "estimate-bracket"
+    },
+    "massLandDenial": {
+      "flaggedCards": [],
+      "flaggedCombos": [],
+      "hasMLD": false
+    },
+    "extraTurns": {
+      "cards": [],
+      "comboExtraTurns": [],
+      "recursionPieceCount": 0,
+      "flagsMultipleIntent": false,
+      "recursionWarning": false,
+      "note": "No extra-turn effects detected."
+    },
+    "bannedCards": [],
+    "stats": {
+      "totalCards": 100,
+      "commanderCount": 2,
+      "nonLandCount": 61,
+      "landCount": 39,
+      "basicLandCount": 10,
+      "nonBasicLandCount": 29,
+      "tappedLandCount": 9,
+      "tappedLandRatio": 0.231,
+      "cleanFixingLandCount": 19,
+      "colorlessUtilityLandCount": 0,
+      "avgCmcNonLand": 3.38,
+      "avgCmcAll": 2.06,
+      "manaCurve": {
+        "0": 0,
+        "1": 18,
+        "2": 9,
+        "3": 5,
+        "4": 5,
+        "5": 12,
+        "6": 11,
+        "7+": 1
+      },
+      "typeBreakdown": {
+        "Creature": 35,
+        "Instant": 15,
+        "Sorcery": 7,
+        "Artifact": 5,
+        "Enchantment": 3,
+        "Planeswalker": 0,
+        "Battle": 0,
+        "Land": 39
+      },
+      "functionCounts": {
+        "ramp": 11,
+        "fastMana": 1,
+        "draw": 10,
+        "removal": 8,
+        "counterspell": 6,
+        "wipe": 2,
+        "tutor": 2,
+        "recursion": 2,
+        "protection": 6
+      }
+    }
+  },
+  "streams": {
+    "stream1": {
+      "deckIdentity": "This is a WURG combat-synergy deck built around turning temporary myriad and attack-generated token copies into permanent creatures using stifle effects, phase-out spells, and combat/turn-ending tricks. The Fourteenth Doctor serves strictly as a four-color enabler (with zero other Doctors in the 99) so Adric, Mathematical Genius can sit in the command zone as both a trigger copier and an on-board answer to delayed exile triggers.",
+      "gamePlanArc": "Early turns focus on deploying one-mana dorks (such as Birds of Paradise, Noble Hierarch, Delighted Halfling, and Llanowar Elves) alongside setup pieces like Adric, Mathematical Genius, Sundial of the Infinite, Dolmen Gate, or Reconnaissance. In the midgame, the deck taps out for 4-to-6-mana myriad creatures or copy enablers like Battle Angels of Tyr, Conclave Evangelist, Elturel Survivors, or Ironwill Forger, which must survive a full turn cycle because the list runs zero haste enablers. Once an attacker untaps, the deck swings across the table, dodges the end-of-combat exile trigger with a held-up trick, and snowballs its kept copies exponentially over the next two to three combat steps.",
+      "primaryWinConditions": [
+        "Exponential combat snowballs by permanently keeping myriad or temporary token copies of high-impact attackers like Conclave Evangelist, Elturel Survivors, Nacatl War-Pride, Battle Angels of Tyr, and Herald of the Host.",
+        "One-sided board resets with Season of Weaving (bouncing all nontoken nonlands while preserving kept token copies) or fused Gallifrey Falls // No More to clear blockers and swing for lethal.",
+        "Value-driven flyers and combat-damage card draw engines (Aerial Extortionist, Ohran Frostfang, Professor Hulk, Goldlust Triad, and Auton Soldier copying top ETB or combat threats) grinding out the table over multiple combat phases."
+      ],
+      "holisticBracket": 2,
+      "holisticRange": {
+        "typical": 2,
+        "ceiling": 3
+      },
+      "expectedTurnClock": {
+        "singlePlayerElimination": "Turns 6-8",
+        "tableWinOrLock": "Turns 7-9",
+        "summary": "Because myriad splits early damage across all three opponents and the deck runs zero haste enablers, even a Turn 1 dork start usually needs Turn 4-5 to keep its first wave of tokens and Turn 6-8 to multiply into lethal damage. Spot removal on a 5-6 mana threat before it untaps, a board wipe hitting the mana dorks, or missing either half of the attacker-plus-trick pairing easily pushes the clock to Turns 8-9+."
+      },
+      "subtleIntentSignals": [
+        "The deck packs an unusually tuned early mana package for a casual combat shell—11 one-mana accelerants plus Bloom Tender, Faeburrow Elder, six fetchlands, and six shocklands—yet pairs it with 9 tapped or slow-fetch lands and 24 spells at MV 5+.",
+        "Opponent-facing disruption is very thin: Path to Exile is the only cheap targeted creature removal spell, and almost all stack interaction (Consign to Memory, Spider-Sense, Louisoix's Sacrifice, Katara's Reversal, Mandate of Peace, Merciful Mandate) is tailored to stifling its own myriad exile triggers rather than policing faster decks.",
+        "Five mass phase-out spells (Clever Concealment, Galadriel's Dismissal, Gallifrey Falls // No More, March of Swirling Mist, Perch Protection) do double duty as both myriad token-keepers and anti-board-wipe protection, making an established token board surprisingly sticky at low-interaction tables."
+      ],
+      "signatureCardsAndSynergies": [
+        {
+          "cards": [
+            "Conclave Evangelist",
+            "Sundial of the Infinite",
+            "Merciful Mandate"
+          ],
+          "note": "With the myriad end-of-combat exile trigger on the stack after combat damage, ending the turn with Sundial of the Infinite or ending combat with Merciful Mandate exiles the trigger so you keep the myriad copies permanently alongside Conclave Evangelist's combat-damage copies, rapidly multiplying from 1 body to 6 to 18+ attackers."
+        },
+        {
+          "cards": [
+            "Adric, Mathematical Genius",
+            "Clever Concealment",
+            "Consign to Memory"
+          ],
+          "note": "Adric can copy a myriad trigger to double your attackers or sacrifice himself to counter a single delayed exile trigger, while Clever Concealment phases out the tokens before the end-of-combat trigger resolves (and Replicated Consign to Memory stifles multiple separate triggers at once)."
+        },
+        {
+          "cards": [
+            "Auton Soldier",
+            "Season of Weaving"
+          ],
+          "note": "Auton Soldier turns any creature on the board—including legendary threats like Professor Hulk or big ETB creatures like Aerial Extortionist and Marang River Regent // Coil and Catch—into a nonlegendary myriad factory, and once those tokens are kept permanently, Season of Weaving bounces every nontoken permanent to clear the way for lethal."
+        }
+      ],
+      "whimsyAndRestraint": {
+        "petCards": [
+          "The Fourteenth Doctor",
+          "Mandate of Peace",
+          "Merciful Mandate",
+          "Omen Hawker"
+        ],
+        "restraintNotes": [
+          "Runs zero Game Changers, zero extra turns, and zero two-card combos—skipping obvious in-color upgrades like Teferi's Protection, Cyclonic Rift, Rhystic Study, Smothering Tithe, Aura Shards, and cheap tutors.",
+          "Includes zero haste enablers and no sudden Overrun-style finishers (like Craterhoof Behemoth or Triumph of the Hordes), keeping every threat telegraphed for a full turn cycle.",
+          "Plays The Fourteenth Doctor purely as a four-color Doctor's companion shell for Adric (with zero Doctors in the 99) and restricts tutors to slow, telegraphed sorceries (Bring to Light and Wargate)."
+        ],
+        "summary": "This is a creative, gimmick-driven Johnny build that uses niche combat-ending instants and ability-only ramp like Omen Hawker to make myriad tokens stick permanently. Despite a crisp fetch-shock and mana-dork backbone, the brewer deliberately held back Game Changers, haste, combos, and efficient removal to keep games centered on multi-turn combat."
+      },
+      "reasoning": "Holistically, this deck belongs in upper Bracket 2 (Battlecruiser) with a Bracket 3 (Clash) ceiling on its cleanest draws. It carries zero Game Changers, zero combos, minimal opponent-facing disruption, and a top-heavy barbell curve (3.38 average nonland MV, 24 cards at MV 5+, zero haste) that relies on a fragile A+B+C combat engine: ramping into a 4-6 mana threat, untapping without it dying, and holding up a separate exile-skipping trick during the end-of-combat step. At a typical four-player table, early pressure is low and lethal takes roughly 7-9 turns, matching Battlecruiser expectations, though its dense one-mana ramp, clean fixing, board-wipe phasing, and exponential myriad snowballs let it punch up into Bracket 3 territory when left unchecked."
+    },
+    "stream2": {
+      "playstyle": "Linear",
+      "playstyleRationale": "The deck executes a single linear combat plan built on high card density—over a dozen myriad or token-copy threats paired with roughly a dozen exile-dodging timing tricks—while Bring to Light and Wargate serve strictly as light glue to find whichever half of the setup is missing.",
+      "velocity": {
+        "typicalScore": 3.4,
+        "ceilingScore": 5.8,
+        "speed": "A typical draw ramps into four- to six-mana non-hasty myriad threats by Turns 3–4, begins multiplying tokens on Turns 5–6, and threatens table lethal around Turns 8–9 (with a single-player elimination possible a turn earlier). Nut draws led by Sol Ring or layered mana dorks into an unanswered Conclave Evangelist, Elturel Survivors, or Nacatl War-Pride can snowball to a Turn 6–7 finish.",
+        "suddenness": "Kills are heavily telegraphed and cannot materialize from an empty board, since the deck runs zero haste enablers and zero infinite combos. Virtually every payoff must sit on the battlefield for a full turn cycle to attack, then rely on a separate timing trick to keep tokens that still need another combat step to finish the table.",
+        "interaction": "Early tempo interaction is narrow and mostly reactive: Path to Exile is the lone cheap creature removal spell, while low-cost spells like Consign to Memory, Spider-Sense, and Mandate of Peace primarily exist to dodge myriad exile triggers rather than police opponents. Holding up four- to six-mana answers like Katara's Reversal, Sublime Epiphany, or Discontinuity directly slows the deck's own top-heavy deployment.",
+        "summary": "Velocity is deliberate and combat-bound, trading burst speed for exponential board growth once multiple myriad copies stick across consecutive combat steps. Fast one-drop ramp gives it an energetic opening, but zero haste and multi-piece combat setup keep its typical clock grounded.",
+        "keyCards": [
+          "Conclave Evangelist",
+          "Elturel Survivors",
+          "Auton Soldier",
+          "Sundial of the Infinite",
+          "Sol Ring"
+        ]
+      },
+      "rudeness": {
+        "typicalScore": 3,
+        "ceilingScore": 5,
+        "overhead": "Bookkeeping overhead is noticeably high for a combat deck due to heavy fetchland shuffling, myriad creating non-identical token copies across three opponents, Adric doubling triggers, and exponential token math from Conclave Evangelist and Nacatl War-Pride.",
+        "disruption": "Proactive denial is minimal—there are zero stax pieces, no land destruction, no discard or edict loops, and no repeatable board locks. Table friction comes mainly from incidental combat disruption like Hammers of Moradin tapping blockers, Aerial Extortionist exiling permanents, or an occasional one-sided Season of Weaving or fused Gallifrey Falls // No More.",
+        "readability": "While the combat win condition is visible on board, stack timing is rules-dense: opponents must track delayed exile triggers countered by Consign to Memory or Adric, combat-ending tricks like Mandate of Peace and Merciful Mandate, phasing tokens out before end of combat, and post-damage Reconnaissance untaps.",
+        "summary": "Actual systemic disruption is low because the deck wins through fair combat without stax, locks, or heavy stack control, keeping table friction modest. Most friction comes from rules complexity and token bookkeeping, with ceiling spikes only when permanent myriad copies of Aerial Extortionist or Marang River Regent start taxing boards.",
+        "keyCards": [
+          "Aerial Extortionist",
+          "Hammers of Moradin",
+          "Season of Weaving",
+          "Mandate of Peace",
+          "Discontinuity"
+        ]
+      },
+      "reliability": {
+        "typicalScore": 4,
+        "ceilingScore": 6,
+        "recoveryStickiness": "Chassis fixing is strong across four colors, yet engine stickiness is fragile: there are no low-cost unconditional draw engines, leaving card refill tied to five- and six-mana plays or connecting in combat with Ohran Frostfang and Broodbirth Viper. Graveyard recovery rests almost entirely on six-mana Sun Titan and Angel of Indemnity, so an early sweep that clears the mana dorks can strand top-heavy hands.",
+        "protection": "Board-wipe resilience is a bright spot thanks to five phasing instants (Clever Concealment, Galadriel's Dismissal, March of Swirling Mist, Gallifrey Falls // No More, and Perch Protection), alongside Dolmen Gate and Reconnaissance keeping attackers alive in combat. On an absolute format scale, however, stack protection is thin and conditional—many counters only hit triggers or noncreature spells, and spending phasing spells proactively to save myriad tokens leaves shields down.",
+        "consistency": "A pronounced barbell curve—dense one-drop mana dorks and situational tricks paired with nearly two dozen five- and six-drops across a very thin three- and four-mana core—creates real variance when dorks die or hands draw only one half of the A+B+C combat equation. The Fourteenth Doctor contributes zero Doctor synergy in the ninety-nine and Adric is a fragile two-drop bottleneck, leaving Wargate and Bring to Light to do heavy lifting for cohesion.",
+        "summary": "Clean four-color land fixing keeps the deck from stumbling on colors, but engine reliability is held back by a top-heavy barbell curve, scarce early draw, and multi-piece A+B+C combat dependence. When dorks survive and phasing protection lines up with a combat draw engine, the deck plays much stickier than its fragile floor.",
+        "keyCards": [
+          "Clever Concealment",
+          "Dolmen Gate",
+          "Reconnaissance",
+          "Wargate",
+          "Sun Titan"
+        ]
+      },
+      "floorVsCeiling": "The floor-to-ceiling band is fairly wide: clunky draws get caught between wiped mana dorks, stranded five- and six-drops, or exile-dodging tricks without a myriad threat, while ceiling draws pair fast dork ramp with permanent doubled myriad copies of Conclave Evangelist, Elturel Survivors, or Auton Soldier backed by phasing protection.",
+      "focusAndCohesion": {
+        "level": "Stretched",
+        "headline": "Unified Myriad Concept Stretched by a Top-Heavy Barbell Curve",
+        "diplomaticNote": "The list commits cleanly to a single creative strategy—keeping myriad and temporary attack tokens via rules-savvy timing tricks—supported by a smooth four-color mana chassis. Even so, the heavy jump from fragile one-drop dorks to nearly two dozen five- and six-drops, combined with a Doctor-less Fourteenth Doctor slot and A+B+C combat dependencies, noticeably widens the gap between its smooth ceiling and clunkier draws."
+      },
+      "cardQualityWithinPlan": "Outside of the tuned four-color fetch/shock land base and classic green one-drop dorks, card selection is organically driven by the myriad-keeping theme rather than ruthless format staples, favoring narrow trigger-stifles and combat-ending tricks over generic draw and removal.",
+      "themeWhimsyAndRestraint": {
+        "petCards": [
+          "Nacatl War-Pride",
+          "Mandate of Peace",
+          "Omen Hawker",
+          "Gallifrey Falls // No More"
+        ],
+        "restraintNotes": [
+          "Omits all infinite combos, extra-combat loops, and haste enablers, committing to telegraphed multi-turn combat wins.",
+          "Skips ubiquitous low-cost card-advantage engines and unconditional counterspells in favor of combat-gated draw and narrow trigger-stifle tricks.",
+          "Runs zero stax pieces and minimal spot removal beyond Path to Exile, keeping disruption light and board-focused."
+        ],
+        "summary": "The list reads like a joyful rules-lawyer brew built around turning temporary myriad tokens into a permanent army, pairing a clean fixing base with deliberate restraint on combos, stax, and generic staples."
+      },
+      "manaFixingNote": "The 39-land mana base featuring fetchlands, shocklands, and rainbow lands meaningfully raises the color-fixing floor across four colors and helps support double-pipped five- and six-drops, without inflating explosive speed—especially since nine slower fetch or tapped lands moderate early tempo and Sol Ring is the lone fast-mana rock."
+    },
+    "stream3": {
+      "hardFloor": 2,
+      "hardFloorLabel": "Bracket 1–2 (Exhibition / Battlecruiser)",
+      "floorReasons": [
+        "Zero Game Changers, zero Permanent Fast Mana GCs, zero definite 2-card combos, no MLD, and no multiple extra-turn intent detected."
+      ],
+      "gameChangers": [],
+      "permanentFastManaCount": 0,
+      "totalGameChangerCount": 0,
+      "hasSolRing": true,
+      "combos": {
+        "twoCardDefinite": [],
+        "twoCardArguable": [],
+        "threePlusCard": [],
+        "totalFound": 0,
+        "source": "estimate-bracket"
+      },
+      "massLandDenial": {
+        "flaggedCards": [],
+        "flaggedCombos": [],
+        "hasMLD": false
+      },
+      "extraTurns": {
+        "cards": [],
+        "comboExtraTurns": [],
+        "recursionPieceCount": 0,
+        "flagsMultipleIntent": false,
+        "recursionWarning": false,
+        "note": "No extra-turn effects detected."
+      },
+      "bannedCards": [],
+      "stats": {
+        "totalCards": 100,
+        "commanderCount": 2,
+        "nonLandCount": 61,
+        "landCount": 39,
+        "basicLandCount": 10,
+        "nonBasicLandCount": 29,
+        "tappedLandCount": 9,
+        "tappedLandRatio": 0.231,
+        "cleanFixingLandCount": 19,
+        "colorlessUtilityLandCount": 0,
+        "avgCmcNonLand": 3.38,
+        "avgCmcAll": 2.06,
+        "manaCurve": {
+          "0": 0,
+          "1": 18,
+          "2": 9,
+          "3": 5,
+          "4": 5,
+          "5": 12,
+          "6": 11,
+          "7+": 1
+        },
+        "typeBreakdown": {
+          "Creature": 35,
+          "Instant": 15,
+          "Sorcery": 7,
+          "Artifact": 5,
+          "Enchantment": 3,
+          "Planeswalker": 0,
+          "Battle": 0,
+          "Land": 39
+        },
+        "functionCounts": {
+          "ramp": 11,
+          "fastMana": 1,
+          "draw": 10,
+          "removal": 8,
+          "counterspell": 6,
+          "wipe": 2,
+          "tutor": 2,
+          "recursion": 2,
+          "protection": 6
+        }
+      }
+    }
+  },
+  "unresolvedCards": [],
+  "cardIndex": {
+    "The Fourteenth Doctor": {
+      "manaCost": "{R/G}{W}{U}",
+      "cmc": 3,
+      "typeLine": "Legendary Creature — Time Lord Doctor",
+      "oracleText": "When you cast this spell, reveal the top fourteen cards of your library. Put all Doctor cards revealed this way into your graveyard and the rest on the bottom of your library in a random order.\nYou may have The Fourteenth Doctor enter as a copy of a Doctor card in your graveyard that was put there from your library this turn. If you do, it gains haste until end of turn.",
+      "imageUri": "https://cards.scryfall.io/normal/front/8/b/8b8a78cf-ee6c-4852-9651-eeaa634daaa1.jpg?1783913387",
+      "tags": []
+    },
+    "Adric, Mathematical Genius": {
+      "manaCost": "{1}{U}",
+      "cmc": 2,
+      "typeLine": "Legendary Creature — Human Artificer",
+      "oracleText": "{2}{U}, {T}: Copy target activated or triggered ability you control. You may choose new targets for the copy.\nUltimate Sacrifice — {1}{U}, Sacrifice Adric: Counter target activated or triggered ability.\nDoctor's companion (You can have two commanders if the other is the Doctor.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/1/f/1f290a17-699e-420d-8322-3e28300a0d2e.jpg?1783914673",
+      "tags": [
+        "counterspell",
+        "removal"
+      ]
+    },
+    "Aerial Extortionist": {
+      "manaCost": "{3}{W}{W}",
+      "cmc": 5,
+      "typeLine": "Creature — Bird Soldier",
+      "oracleText": "Flying\nWhenever this creature enters or deals combat damage to a player, exile up to one target nonland permanent. For as long as that card remains exiled, its owner may cast it.\nWhenever another player casts a spell from anywhere other than their hand, draw a card.",
+      "imageUri": "https://cards.scryfall.io/normal/front/5/3/5353bcb9-800d-4d74-95fa-42350a0f25de.jpg?1783913034",
+      "tags": [
+        "draw"
+      ]
+    },
+    "Angel of Indemnity": {
+      "manaCost": "{5}{W}",
+      "cmc": 6,
+      "typeLine": "Creature — Angel Warrior",
+      "oracleText": "Flying, lifelink\nWhen this creature enters, return target permanent card with mana value 4 or less from your graveyard to the battlefield.\nEncore {6}{W}{W} ({6}{W}{W}, Exile this card from your graveyard: For each opponent, create a token copy that attacks that opponent this turn if able. They gain haste. Sacrifice them at the beginning of the next end step. Activate only as a sorcery.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/4/1/41163f43-7357-4bbc-a1e7-9c8070135c93.jpg?1783903816",
+      "tags": [
+        "recursion"
+      ]
+    },
+    "Arid Mesa": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Mountain or Plains card, put it onto the battlefield, then shuffle.",
+      "imageUri": "https://cards.scryfall.io/normal/front/2/5/25ac5405-df7b-4097-914a-022cb18e20d4.jpg?1783926797",
+      "tags": [
+        "clean_fixing_land"
+      ]
+    },
+    "Auton Soldier": {
+      "manaCost": "{4}{U}{U}",
+      "cmc": 6,
+      "typeLine": "Artifact Creature — Alien Soldier",
+      "oracleText": "You may have this creature enter as a copy of any creature on the battlefield, except it isn't legendary, is an artifact in addition to its other types, and has myriad. (Whenever it attacks, for each opponent other than defending player, you may create a token copy that's tapped and attacking that player or a planeswalker they control. Exile the tokens at end of combat.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/4/c/4cc35b82-a233-4460-968e-d90980fb2074.jpg?1783914672",
+      "tags": []
+    },
+    "Avacyn's Pilgrim": {
+      "manaCost": "{G}",
+      "cmc": 1,
+      "typeLine": "Creature — Human Monk",
+      "oracleText": "{T}: Add {W}.",
+      "imageUri": "https://cards.scryfall.io/normal/front/a/3/a390a7df-b8da-41aa-93e5-2c0db938a27e.jpg?1783925334",
+      "tags": [
+        "ramp"
+      ]
+    },
+    "Battle Angels of Tyr": {
+      "manaCost": "{2}{W}{W}",
+      "cmc": 4,
+      "typeLine": "Creature — Angel Knight",
+      "oracleText": "Flying, myriad\nWhenever this creature deals combat damage to a player, draw a card if that player has more cards in hand than each other player. Then you create a Treasure token if that player controls more lands than each other player. Then you gain 3 life if that player has more life than each other player.",
+      "imageUri": "https://cards.scryfall.io/normal/front/4/c/4c91dbf4-94fa-45d0-b8ed-a778b11d789b.jpg?1783922818",
+      "tags": [
+        "draw"
+      ]
+    },
+    "Birds of Paradise": {
+      "manaCost": "{G}",
+      "cmc": 1,
+      "typeLine": "Creature — Bird",
+      "oracleText": "Flying\n{T}: Add one mana of any color.",
+      "imageUri": "https://cards.scryfall.io/normal/front/4/9/492c2f9a-51e7-4e0f-9899-23bf43ea988b.jpg?1783903230",
+      "tags": [
+        "ramp"
+      ]
+    },
+    "Blade of Selves": {
+      "manaCost": "{2}",
+      "cmc": 2,
+      "typeLine": "Artifact — Equipment",
+      "oracleText": "Equipped creature has myriad. (Whenever it attacks, for each opponent other than defending player, you may create a token copy that's tapped and attacking that player or a planeswalker they control. Exile the tokens at end of combat.)\nEquip {4}",
+      "imageUri": "https://cards.scryfall.io/normal/front/d/0/d0ca6a34-724f-47bb-b12d-c4998ffc3bf7.jpg?1783907016",
+      "tags": []
+    },
+    "Bloom Tender": {
+      "manaCost": "{1}{G}",
+      "cmc": 2,
+      "typeLine": "Creature — Elf Druid",
+      "oracleText": "Vivid — {T}: For each color among permanents you control, add one mana of that color.",
+      "imageUri": "https://cards.scryfall.io/normal/front/b/a/ba86688d-18f0-4b5c-a797-42bf125a6c9f.jpg?1783904436",
+      "tags": []
+    },
+    "Boreal Druid": {
+      "manaCost": "{G}",
+      "cmc": 1,
+      "typeLine": "Snow Creature — Elf Druid",
+      "oracleText": "{T}: Add {C}.",
+      "imageUri": "https://cards.scryfall.io/normal/front/4/7/473d3633-6dc7-4026-a50e-3ea76b9e8c20.jpg?1783943332",
+      "tags": [
+        "ramp"
+      ]
+    },
+    "Bountiful Landscape": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "{T}: Add {C}.\n{T}, Sacrifice this land: Search your library for a basic Forest, Island, or Mountain card, put it onto the battlefield tapped, then shuffle.\nCycling {G}{U}{R} ({G}{U}{R}, Discard this card: Draw a card.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/f/1/f1c99617-6e38-4af7-a064-6db9a5e2cc6a.jpg?1783906999",
+      "tags": [
+        "tapped_land"
+      ]
+    },
+    "Breeding Pool": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land — Forest Island",
+      "oracleText": "({T}: Add {G} or {U}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+      "imageUri": "https://cards.scryfall.io/normal/front/6/3/63e4dc07-c742-41bd-8301-861637908fd1.jpg?1784036820",
+      "tags": [
+        "clean_fixing_land"
+      ]
+    },
+    "Bring to Light": {
+      "manaCost": "{3}{G}{U}",
+      "cmc": 5,
+      "typeLine": "Sorcery",
+      "oracleText": "Converge — Search your library for a creature, instant, or sorcery card with mana value less than or equal to the number of colors of mana spent to cast this spell, exile that card, then shuffle. You may cast that card without paying its mana cost.",
+      "imageUri": "https://cards.scryfall.io/normal/front/e/3/e3399260-a81a-475c-9b87-1efb1a13f8d6.jpg?1783921847",
+      "tags": [
+        "tutor"
+      ]
+    },
+    "Broodbirth Viper": {
+      "manaCost": "{4}{U}",
+      "cmc": 5,
+      "typeLine": "Creature — Snake",
+      "oracleText": "Myriad (Whenever this creature attacks, for each opponent other than defending player, you may create a token copy that's tapped and attacking that player or a planeswalker they control. Exile the tokens at end of combat.)\nWhenever this creature deals combat damage to a player, you may draw a card.",
+      "imageUri": "https://cards.scryfall.io/normal/front/e/b/ebf51c44-aa06-476e-b081-b71c11b1e8ba.jpg?1783938115",
+      "tags": []
+    },
+    "City of Brass": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "Whenever this land becomes tapped, it deals 1 damage to you.\n{T}: Add one mana of any color.",
+      "imageUri": "https://cards.scryfall.io/normal/front/c/2/c21565d0-fc40-4d89-9b27-87c03385e0af.jpg?1783904153",
+      "tags": [
+        "clean_fixing_land"
+      ]
+    },
+    "Clever Concealment": {
+      "manaCost": "{2}{W}{W}",
+      "cmc": 4,
+      "typeLine": "Instant",
+      "oracleText": "Convoke (Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature's color.)\nAny number of target nonland permanents you control phase out. (Treat them and anything attached to them as though they don't exist until your next turn.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/4/1/41d45a8a-ea1d-4fbc-86d2-5d6340f3b639.jpg?1783903251",
+      "tags": [
+        "protection"
+      ]
+    },
+    "Command Tower": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "{T}: Add one mana of any color in your commander's color identity.",
+      "imageUri": "https://cards.scryfall.io/normal/front/1/a/1ac6cb62-45da-4e9a-84c6-09e6eacf0664.jpg?1789644465",
+      "tags": [
+        "clean_fixing_land"
+      ]
+    },
+    "Conclave Evangelist": {
+      "manaCost": "{3}{G/W}{G/W}",
+      "cmc": 5,
+      "typeLine": "Creature — Elephant Cleric",
+      "oracleText": "Myriad (Whenever this creature attacks, for each opponent other than defending player, you may create a token copy that's tapped and attacking that player or a planeswalker they control. Exile the tokens at end of combat.)\nWhenever this creature deals combat damage to a player, create a token that's a copy of this creature.",
+      "imageUri": "https://cards.scryfall.io/normal/front/0/d/0dcccbd8-2135-45e6-8802-8dcaa382a398.jpg?1783912577",
+      "tags": []
+    },
+    "Consign to Memory": {
+      "manaCost": "{U}",
+      "cmc": 1,
+      "typeLine": "Instant",
+      "oracleText": "Replicate {1} (When you cast this spell, copy it for each time you paid its replicate cost. You may choose new targets for the copies.)\nCounter target triggered ability or colorless spell.",
+      "imageUri": "https://cards.scryfall.io/normal/front/b/c/bc95af55-d1dd-4fe6-adb0-3ad6db20d986.jpg?1783911293",
+      "tags": [
+        "counterspell",
+        "removal"
+      ]
+    },
+    "Corporeal Projection": {
+      "manaCost": "{U}{R}",
+      "cmc": 2,
+      "typeLine": "Sorcery",
+      "oracleText": "Target creature you control gains myriad until end of turn. (Whenever it attacks, for each opponent other than defending player, you may create a token copy that's tapped and attacking that player or a planeswalker they control. Exile the tokens at end of combat.)\nOverload {3}{U}{U}{R}{R} (You may cast this spell for its overload cost. If you do, change \"target\" in its text to \"each.\")",
+      "imageUri": "https://cards.scryfall.io/normal/front/7/9/79611fce-ff17-4de6-8f54-8f3faced9322.jpg?1783912576",
+      "tags": []
+    },
+    "Delighted Halfling": {
+      "manaCost": "{G}",
+      "cmc": 1,
+      "typeLine": "Creature — Halfling Citizen",
+      "oracleText": "{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast a legendary spell, and that spell can't be countered.",
+      "imageUri": "https://cards.scryfall.io/normal/front/7/1/71384418-173a-4f77-adab-56e52fa23692.jpg?1783916276",
+      "tags": [
+        "ramp"
+      ]
+    },
+    "Discontinuity": {
+      "manaCost": "{3}{U}{U}{U}",
+      "cmc": 6,
+      "typeLine": "Instant",
+      "oracleText": "During your turn, this spell costs {2}{U}{U} less to cast.\nEnd the turn. (Exile all spells and abilities from the stack, including this card. The player whose turn it is discards down to their maximum hand size. Damage wears off, and \"this turn\" and \"until end of turn\" effects end.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/b/3/b33ba0a8-04e9-4df6-af20-a3ca4470cdcc.jpg?1783930730",
+      "tags": []
+    },
+    "Dolmen Gate": {
+      "manaCost": "{2}",
+      "cmc": 2,
+      "typeLine": "Artifact",
+      "oracleText": "Prevent all combat damage that would be dealt to attacking creatures you control.",
+      "imageUri": "https://cards.scryfall.io/normal/front/f/d/fdcbf10e-32f2-41c5-a7a2-5f24662892d2.jpg?1783942851",
+      "tags": [
+        "protection"
+      ]
+    },
+    "Elturel Survivors": {
+      "manaCost": "{3}{R}",
+      "cmc": 4,
+      "typeLine": "Creature — Tiefling Peasant",
+      "oracleText": "Trample, myriad (Whenever this creature attacks, for each opponent other than defending player, you may create a token copy that's tapped and attacking that player or a planeswalker they control. Exile the tokens at end of combat.)\nAs long as this creature is attacking, it gets +X/+0, where X is the number of lands defending player controls.",
+      "imageUri": "https://cards.scryfall.io/normal/front/e/3/e376b59a-5702-4706-b713-01cab4e253cc.jpg?1783922740",
+      "tags": []
+    },
+    "Elvish Mystic": {
+      "manaCost": "{G}",
+      "cmc": 1,
+      "typeLine": "Creature — Elf Druid",
+      "oracleText": "{T}: Add {G}.",
+      "imageUri": "https://cards.scryfall.io/normal/front/0/8/08b9a296-3b76-4f8f-9d71-7c9af92bb3b4.jpg?1785647413",
+      "tags": [
+        "ramp"
+      ]
+    },
+    "Escape Tunnel": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.\n{T}, Sacrifice this land: Target creature with power 2 or less can't be blocked this turn.",
+      "imageUri": "https://cards.scryfall.io/normal/front/5/d/5df90940-15ea-418c-8547-6c75d69ec6d3.jpg?1783904064",
+      "tags": [
+        "tapped_land"
+      ]
+    },
+    "Evolving Wilds": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.",
+      "imageUri": "https://cards.scryfall.io/normal/front/c/0/c0318a48-30e4-4ef7-be3d-5e561c5ce428.jpg?1783903203",
+      "tags": [
+        "tapped_land"
+      ]
+    },
+    "Exotic Orchard": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "{T}: Add one mana of any color that a land an opponent controls could produce.",
+      "imageUri": "https://cards.scryfall.io/normal/front/c/c/cc14b1ee-5def-42df-8ef6-0d91dba39e3a.jpg?1789599911",
+      "tags": [
+        "clean_fixing_land"
+      ]
+    },
+    "Fabled Passage": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle. Then if you control four or more lands, untap that land.",
+      "imageUri": "https://cards.scryfall.io/normal/front/7/6/76edd22f-808e-4a7c-b941-13c0f5e30418.jpg?1789599905",
+      "tags": [
+        "clean_fixing_land"
+      ]
+    },
+    "Faeburrow Elder": {
+      "manaCost": "{1}{G}{W}",
+      "cmc": 3,
+      "typeLine": "Creature — Treefolk Druid",
+      "oracleText": "Vigilance\nThis creature gets +1/+1 for each color among permanents you control.\n{T}: For each color among permanents you control, add one mana of that color.",
+      "imageUri": "https://cards.scryfall.io/normal/front/1/4/145dcac4-2c53-4ae9-9ede-24dc07474b01.jpg?1783911522",
+      "tags": []
+    },
+    "Flooded Strand": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Plains or Island card, put it onto the battlefield, then shuffle.",
+      "imageUri": "https://cards.scryfall.io/normal/front/8/f/8f85e12c-196b-4459-b81f-0c9c854e9f57.jpg?1783911240",
+      "tags": [
+        "clean_fixing_land"
+      ]
+    },
+    "Forest": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Basic Land — Forest",
+      "oracleText": "({T}: Add {G}.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/2/e/2e781bfd-f8cb-4d20-b977-4359f3a21311.jpg?1791578317",
+      "tags": []
+    },
+    "Fyndhorn Elves": {
+      "manaCost": "{G}",
+      "cmc": 1,
+      "typeLine": "Creature — Elf Druid",
+      "oracleText": "{T}: Add {G}.",
+      "imageUri": "https://cards.scryfall.io/normal/front/4/5/450744cf-7eba-491b-97b0-ca80c6368bbb.jpg?1783928794",
+      "tags": [
+        "ramp"
+      ]
+    },
+    "Galadriel's Dismissal": {
+      "manaCost": "{W}",
+      "cmc": 1,
+      "typeLine": "Instant",
+      "oracleText": "Kicker {2}{W} (You may pay an additional {2}{W} as you cast this spell.)\nTarget creature phases out. If this spell was kicked, each creature target player controls phases out instead. (Treat phased-out creatures and anything attached to them as though they don't exist until their controller's next turn.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/2/d/2d1c66a7-a39e-4869-80c7-1cec89777e0d.jpg?1783914199",
+      "tags": [
+        "protection"
+      ]
+    },
+    "Gallifrey Falls // No More": {
+      "manaCost": "{4}{R}{R} // {2}{W}",
+      "cmc": 9,
+      "typeLine": "Instant // Instant",
+      "oracleText": "Gallifrey Falls: Gallifrey Falls deals 4 damage to each creature. If a creature dealt damage this way would die this turn, exile it instead.\nFuse (You may cast one or both halves of this card from your hand.)\n//\nNo More: Any number of target creatures you control phase out.\nFuse (You may cast one or both halves of this card from your hand.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/a/1/a15c30fe-fe57-4551-ace5-42e5568809b3.jpg?1783914632",
+      "tags": [
+        "wipe",
+        "protection"
+      ]
+    },
+    "Gallifrey Falls": {
+      "manaCost": "{4}{R}{R} // {2}{W}",
+      "cmc": 9,
+      "typeLine": "Instant // Instant",
+      "oracleText": "Gallifrey Falls: Gallifrey Falls deals 4 damage to each creature. If a creature dealt damage this way would die this turn, exile it instead.\nFuse (You may cast one or both halves of this card from your hand.)\n//\nNo More: Any number of target creatures you control phase out.\nFuse (You may cast one or both halves of this card from your hand.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/a/1/a15c30fe-fe57-4551-ace5-42e5568809b3.jpg?1783914632",
+      "tags": [
+        "wipe",
+        "protection"
+      ]
+    },
+    "Goldlust Triad": {
+      "manaCost": "{4}{R}",
+      "cmc": 5,
+      "typeLine": "Creature — Dragon",
+      "oracleText": "Flying\nMyriad (Whenever this creature attacks, for each opponent other than defending player, you may create a token copy that's tapped and attacking that player or a planeswalker they control. Exile the tokens at end of combat.)\nWhenever this creature deals combat damage to a player, create a Treasure token.",
+      "imageUri": "https://cards.scryfall.io/normal/front/2/8/2876d57a-a17e-4892-9992-321a32562e13.jpg?1783907174",
+      "tags": []
+    },
+    "Hallowed Fountain": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land — Plains Island",
+      "oracleText": "({T}: Add {W} or {U}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+      "imageUri": "https://cards.scryfall.io/normal/front/b/7/b7285986-7e08-4969-86ef-452dc5bfdd9f.jpg?1784036830",
+      "tags": [
+        "clean_fixing_land"
+      ]
+    },
+    "Hammers of Moradin": {
+      "manaCost": "{2}{W}",
+      "cmc": 3,
+      "typeLine": "Creature — Dwarf Cleric",
+      "oracleText": "Myriad (Whenever this creature attacks, for each opponent other than defending player, you may create a token copy that's tapped and attacking that player or a planeswalker they control. Exile the tokens at end of combat.)\nWhenever this creature attacks, for each opponent, tap up to one target creature that player controls.",
+      "imageUri": "https://cards.scryfall.io/normal/front/e/7/e7429a5b-5579-4c4e-89ff-ee7f43db37e4.jpg?1783922811",
+      "tags": []
+    },
+    "Heartwood Crafter // Soul Tether": {
+      "manaCost": "{G} // {2}{R/G}",
+      "cmc": 1,
+      "typeLine": "Creature — Elf Artificer // Sorcery",
+      "oracleText": "Heartwood Crafter: This creature enters prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.)\n{T}: Add {C}. This mana can't be spent to cast spells from your hand.\n//\nSoul Tether: Create a Heartwood token. (It's a red and green artifact with \"{T}: Add {R} or {G}.\")",
+      "imageUri": "https://cards.scryfall.io/normal/front/9/1/910a1f41-17fd-4ab0-9597-7151e79dc760.jpg?1789127630",
+      "tags": [
+        "ramp"
+      ]
+    },
+    "Heartwood Crafter": {
+      "manaCost": "{G} // {2}{R/G}",
+      "cmc": 1,
+      "typeLine": "Creature — Elf Artificer // Sorcery",
+      "oracleText": "Heartwood Crafter: This creature enters prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.)\n{T}: Add {C}. This mana can't be spent to cast spells from your hand.\n//\nSoul Tether: Create a Heartwood token. (It's a red and green artifact with \"{T}: Add {R} or {G}.\")",
+      "imageUri": "https://cards.scryfall.io/normal/front/9/1/910a1f41-17fd-4ab0-9597-7151e79dc760.jpg?1789127630",
+      "tags": [
+        "ramp"
+      ]
+    },
+    "Herald of the Host": {
+      "manaCost": "{3}{W}{W}",
+      "cmc": 5,
+      "typeLine": "Creature — Angel",
+      "oracleText": "Flying, vigilance\nMyriad (Whenever this creature attacks, for each opponent other than defending player, you may create a token copy that's tapped and attacking that player or a planeswalker they control. Exile the tokens at end of combat.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/e/8/e8d57d75-275d-45c8-85f4-aab230af35b2.jpg?1783915721",
+      "tags": []
+    },
+    "Horizon of Progress": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "{T}, Pay 1 life: Add one mana of any type that a land you control could produce.\n{3}, {T}: You may put a land card from your hand onto the battlefield tapped.\n{1}, {T}, Sacrifice this land: Draw a card.",
+      "imageUri": "https://cards.scryfall.io/normal/front/5/a/5ae3a9c8-194e-421b-b77d-9c8784442651.jpg?1783911415",
+      "tags": [
+        "clean_fixing_land",
+        "draw"
+      ]
+    },
+    "Ironwill Forger": {
+      "manaCost": "{3}{W}",
+      "cmc": 4,
+      "typeLine": "Creature — Orc Artificer",
+      "oracleText": "Lieutenant — At the beginning of combat on your turn, if you control your commander, target nonlegendary creature you control gains myriad until end of turn. (Whenever it attacks, for each opponent other than defending player, you may create a token copy that's tapped and attacking that player or a planeswalker they control. Exile the tokens at end of combat.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/5/3/53398f76-7c8a-4009-8f28-9ce586e2c7e4.jpg?1783907184",
+      "tags": []
+    },
+    "Island": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Basic Land — Island",
+      "oracleText": "({T}: Add {U}.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/1/3/1335d293-3dd2-4f13-bd2c-22181f4528ee.jpg?1791578424",
+      "tags": []
+    },
+    "Katara's Reversal": {
+      "manaCost": "{2}{U}{U}",
+      "cmc": 4,
+      "typeLine": "Instant",
+      "oracleText": "Counter up to four target spells and/or abilities.\nUntap up to four target artifacts and/or creatures.",
+      "imageUri": "https://cards.scryfall.io/normal/front/8/b/8ba06a79-d3b7-4705-9c5e-becaea1dd9e3.jpg?1783904839",
+      "tags": [
+        "counterspell",
+        "removal"
+      ]
+    },
+    "Llanowar Elves": {
+      "manaCost": "{G}",
+      "cmc": 1,
+      "typeLine": "Creature — Elf Druid",
+      "oracleText": "{T}: Add {G}.",
+      "imageUri": "https://cards.scryfall.io/normal/front/6/a/6a0b230b-d391-4998-a3f7-7b158a0ec2cd.jpg?1783909057",
+      "tags": [
+        "ramp"
+      ]
+    },
+    "Lórien Revealed": {
+      "manaCost": "{3}{U}{U}",
+      "cmc": 5,
+      "typeLine": "Sorcery",
+      "oracleText": "Draw three cards.\nIslandcycling {1} ({1}, Discard this card: Search your library for an Island card, reveal it, put it into your hand, then shuffle.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/2/0/209204c7-aae5-4768-91b8-89c8c4d4a97f.jpg?1785497454",
+      "tags": [
+        "draw"
+      ]
+    },
+    "Louisoix's Sacrifice": {
+      "manaCost": "{U}",
+      "cmc": 1,
+      "typeLine": "Instant",
+      "oracleText": "As an additional cost to cast this spell, sacrifice a legendary creature or pay {2}.\nCounter target activated ability, triggered ability, or noncreature spell.",
+      "imageUri": "https://cards.scryfall.io/normal/front/4/a/4a6976f2-0bd5-449a-8fcf-f5a732ce22c1.jpg?1783906634",
+      "tags": [
+        "counterspell",
+        "removal"
+      ]
+    },
+    "Mana Confluence": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "{T}, Pay 1 life: Add one mana of any color.",
+      "imageUri": "https://cards.scryfall.io/normal/front/5/0/504a69eb-3c2d-4bb1-b117-252b15acf0c2.jpg?1783939402",
+      "tags": [
+        "clean_fixing_land"
+      ]
+    },
+    "Mandate of Peace": {
+      "manaCost": "{1}{W}",
+      "cmc": 2,
+      "typeLine": "Instant",
+      "oracleText": "Cast this spell only during combat.\nYour opponents can't cast spells this turn.\nEnd the combat phase. (Remove all attackers and blockers from combat. Exile all spells and abilities from the stack, including this spell.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/d/2/d243055f-892e-4042-9694-13d5e99e3550.jpg?1783932814",
+      "tags": []
+    },
+    "Marang River Regent // Coil and Catch": {
+      "manaCost": "{4}{U}{U} // {3}{U}",
+      "cmc": 6,
+      "typeLine": "Creature — Dragon // Instant — Omen",
+      "oracleText": "Marang River Regent: Flying\nWhen this creature enters, return up to two other target nonland permanents to their owners' hands.\n//\nCoil and Catch: Draw three cards, then discard a card. (Then shuffle this card into its owner's library.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/f/8/f890bdc7-32e6-4492-bac7-7cabf54a8bfd.jpg?1783907393",
+      "tags": [
+        "draw"
+      ]
+    },
+    "Marang River Regent": {
+      "manaCost": "{4}{U}{U} // {3}{U}",
+      "cmc": 6,
+      "typeLine": "Creature — Dragon // Instant — Omen",
+      "oracleText": "Marang River Regent: Flying\nWhen this creature enters, return up to two other target nonland permanents to their owners' hands.\n//\nCoil and Catch: Draw three cards, then discard a card. (Then shuffle this card into its owner's library.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/f/8/f890bdc7-32e6-4492-bac7-7cabf54a8bfd.jpg?1783907393",
+      "tags": [
+        "draw"
+      ]
+    },
+    "March of Swirling Mist": {
+      "manaCost": "{X}{U}",
+      "cmc": 1,
+      "typeLine": "Instant",
+      "oracleText": "As an additional cost to cast this spell, you may exile any number of blue cards from your hand. This spell costs {2} less to cast for each card exiled this way.\nUp to X target creatures phase out. (While they're phased out, they're treated as though they don't exist. Each one phases in before its controller untaps during their next untap step.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/1/0/100171d8-7436-44c8-b4cb-0101ffa05c25.jpg?1783923901",
+      "tags": [
+        "protection"
+      ]
+    },
+    "Merciful Mandate": {
+      "manaCost": "{1}{W}",
+      "cmc": 2,
+      "typeLine": "Instant",
+      "oracleText": "Untap all creatures you control. If it's a combat phase, you may end the combat phase. (Remove all attackers and blockers from combat. Exile all spells and abilities from the stack, including this spell.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/3/0/30bfd653-fd11-415e-906d-b005edd3b811.jpg?1793196885",
+      "tags": []
+    },
+    "Misty Rainforest": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Forest or Island card, put it onto the battlefield, then shuffle.",
+      "imageUri": "https://cards.scryfall.io/normal/front/8/8/88231c0d-0cc8-44ec-bf95-81d1710ac141.jpg?1783926795",
+      "tags": [
+        "clean_fixing_land"
+      ]
+    },
+    "Mountain": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Basic Land — Mountain",
+      "oracleText": "({T}: Add {R}.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/8/5/85177bd7-6c50-48da-b692-ae5fe7bd357c.jpg?1791578439",
+      "tags": []
+    },
+    "Multiversal Passage": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "As this land enters, choose a basic land type. Then you may pay 2 life. If you don't, it enters tapped.\nThis land is the chosen type.",
+      "imageUri": "https://cards.scryfall.io/normal/front/f/5/f5fb426a-5618-4dd4-9c51-0cc847be8c1d.jpg?1783905299",
+      "tags": []
+    },
+    "Nacatl War-Pride": {
+      "manaCost": "{3}{G}{G}{G}",
+      "cmc": 6,
+      "typeLine": "Creature — Cat Warrior",
+      "oracleText": "This creature must be blocked by exactly one creature if able.\nWhenever this creature attacks, create X tokens that are copies of it and that are tapped and attacking, where X is the number of creatures defending player controls. Exile the tokens at the beginning of the next end step.",
+      "imageUri": "https://cards.scryfall.io/normal/front/4/e/4ef863d2-1e11-41cc-90d5-008bf6234565.jpg?1783943095",
+      "tags": []
+    },
+    "Noble Hierarch": {
+      "manaCost": "{G}",
+      "cmc": 1,
+      "typeLine": "Creature — Human Druid",
+      "oracleText": "Exalted (Whenever a creature you control attacks alone, that creature gets +1/+1 until end of turn.)\n{T}: Add {G}, {W}, or {U}.",
+      "imageUri": "https://cards.scryfall.io/normal/front/4/0/400382a4-aea2-4827-b06a-1b0b3745908b.jpg?1783930143",
+      "tags": [
+        "ramp"
+      ]
+    },
+    "Ohran Frostfang": {
+      "manaCost": "{3}{G}{G}",
+      "cmc": 5,
+      "typeLine": "Snow Creature — Snake",
+      "oracleText": "Attacking creatures you control have deathtouch.\nWhenever a creature you control deals combat damage to a player, draw a card.",
+      "imageUri": "https://cards.scryfall.io/normal/front/5/5/55fb93e6-d057-4b70-ad12-e98291fd4a2c.jpg?1783903764",
+      "tags": [
+        "draw"
+      ]
+    },
+    "Omen Hawker": {
+      "manaCost": "{U}",
+      "cmc": 1,
+      "typeLine": "Creature — Octopus Advisor",
+      "oracleText": "{T}: Add {C}{U}. Spend this mana only to activate abilities.",
+      "imageUri": "https://cards.scryfall.io/normal/front/d/0/d0749c3c-e3f7-4c96-8c5b-4fd2401544c4.jpg?1783917029",
+      "tags": [
+        "ramp"
+      ]
+    },
+    "Overlord of the Floodpits": {
+      "manaCost": "{3}{U}{U}",
+      "cmc": 5,
+      "typeLine": "Enchantment Creature — Avatar Horror",
+      "oracleText": "Impending 4—{1}{U}{U} (If you cast this spell for its impending cost, it enters with four time counters and isn't a creature until the last is removed. At the beginning of your end step, remove a time counter from it.)\nFlying\nWhenever this permanent enters or attacks, draw two cards, then discard a card.",
+      "imageUri": "https://cards.scryfall.io/normal/front/5/f/5fca5de8-9cda-4370-9f72-4462f8cfd696.jpg?1783909491",
+      "tags": [
+        "draw"
+      ]
+    },
+    "Path to Exile": {
+      "manaCost": "{W}",
+      "cmc": 1,
+      "typeLine": "Instant",
+      "oracleText": "Exile target creature. Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle.",
+      "imageUri": "https://cards.scryfall.io/normal/front/2/2/22e08a78-55b7-46b0-bd1a-a51548fc1861.jpg?1789599789",
+      "tags": [
+        "removal"
+      ]
+    },
+    "Perch Protection": {
+      "manaCost": "{4}{W}{W}",
+      "cmc": 6,
+      "typeLine": "Instant",
+      "oracleText": "Gift an extra turn (You may promise an opponent a gift as you cast this spell. If you do, they take an extra turn after this one.)\nCreate four 2/2 blue Bird creature tokens with flying. If the gift was promised, all permanents you control phase out, and until your next turn, your life total can't change and you gain protection from everything.\nExile Perch Protection.",
+      "imageUri": "https://cards.scryfall.io/normal/front/f/3/f3afb862-c156-495b-a0df-4c4ed0bbc869.jpg?1787677318",
+      "tags": [
+        "protection"
+      ]
+    },
+    "Perilous Landscape": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "{T}: Add {C}.\n{T}, Sacrifice this land: Search your library for a basic Island, Mountain, or Plains card, put it onto the battlefield tapped, then shuffle.\nCycling {U}{R}{W} ({U}{R}{W}, Discard this card: Draw a card.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/f/e/fec4ca25-ef4c-4500-9bec-60d29c060b83.jpg?1789599914",
+      "tags": [
+        "tapped_land"
+      ]
+    },
+    "Plains": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Basic Land — Plains",
+      "oracleText": "({T}: Add {W}.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/0/9/09ac862f-0a51-44dd-b86f-9412b8218b13.jpg?1791578423",
+      "tags": []
+    },
+    "Prismatic Vista": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "{T}, Pay 1 life, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield, then shuffle.",
+      "imageUri": "https://cards.scryfall.io/normal/front/e/3/e37da81e-be12-45a2-9128-376f1ad7b3e8.jpg?1783933066",
+      "tags": [
+        "clean_fixing_land"
+      ]
+    },
+    "Professor Hulk": {
+      "manaCost": "{4}{U}{U}",
+      "cmc": 6,
+      "typeLine": "Legendary Creature — Gamma Scientist Hero",
+      "oracleText": "Trample\nWhenever Professor Hulk deals combat damage to a player, draw that many cards.",
+      "imageUri": "https://cards.scryfall.io/normal/front/1/b/1b03fa4e-b3a1-4c23-8341-e9ce89aa872f.jpg?1783903291",
+      "tags": [
+        "draw"
+      ]
+    },
+    "Quantum Misalignment": {
+      "manaCost": "{4}{U}",
+      "cmc": 5,
+      "typeLine": "Sorcery",
+      "oracleText": "Create a token that's a copy of target creature you control, except it isn't legendary.\nRebound (If you cast this spell from your hand, exile it as it resolves. At the beginning of your next upkeep, you may cast this card from exile without paying its mana cost.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/5/6/561caecd-e065-48f6-8fde-85b938794ed3.jpg?1783903239",
+      "tags": []
+    },
+    "Reconnaissance": {
+      "manaCost": "{W}",
+      "cmc": 1,
+      "typeLine": "Enchantment",
+      "oracleText": "{0}: Remove target attacking creature you control from combat and untap it. (If you activate during end of combat, the creature will untap after it deals combat damage.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/a/1/a16012d8-703c-4385-8769-13e3caba3fc6.jpg?1783946529",
+      "tags": []
+    },
+    "Sacred Foundry": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land — Mountain Plains",
+      "oracleText": "({T}: Add {R} or {W}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+      "imageUri": "https://cards.scryfall.io/normal/front/a/7/a7758cc6-4e18-48a5-8720-5f42b5cd9d31.jpg?1784036842",
+      "tags": [
+        "clean_fixing_land"
+      ]
+    },
+    "Scalding Tarn": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "{T}, Pay 1 life, Sacrifice this land: Search your library for an Island or Mountain card, put it onto the battlefield, then shuffle.",
+      "imageUri": "https://cards.scryfall.io/normal/front/7/1/71e491c5-8c07-449b-b2f1-ffa052e6d311.jpg?1783926793",
+      "tags": [
+        "clean_fixing_land"
+      ]
+    },
+    "Scion of Calamity": {
+      "manaCost": "{3}{G}{G}",
+      "cmc": 5,
+      "typeLine": "Creature — Dinosaur",
+      "oracleText": "Myriad (Whenever this creature attacks, for each opponent other than defending player, you may create a token copy that's tapped and attacking that player or a planeswalker they control. Exile the tokens at end of combat.)\nWhenever this creature deals combat damage to a player, destroy target artifact or enchantment that player controls.",
+      "imageUri": "https://cards.scryfall.io/normal/front/7/5/75db3c02-7a03-4de5-a70e-220777227dd3.jpg?1783913907",
+      "tags": [
+        "removal"
+      ]
+    },
+    "Scurry of Squirrels": {
+      "manaCost": "{2}{G}",
+      "cmc": 3,
+      "typeLine": "Creature — Squirrel Scout",
+      "oracleText": "Myriad, myriad (Whenever this creature attacks, for each opponent other than defending player, you may create a token that's a copy of this creature that's tapped and attacking that player or a planeswalker they control. Then do it again. Exile the tokens at end of combat.)\nWhenever this creature deals combat damage to a player, put a +1/+1 counter on target creature you control.",
+      "imageUri": "https://cards.scryfall.io/normal/front/1/9/19cd0c16-ade9-4d13-be15-678d24ee45c0.jpg?1797557354",
+      "tags": []
+    },
+    "Season of Weaving": {
+      "manaCost": "{4}{U}{U}",
+      "cmc": 6,
+      "typeLine": "Sorcery",
+      "oracleText": "Choose up to five {P} worth of modes. You may choose the same mode more than once.\n{P} — Draw a card.\n{P}{P} — Choose an artifact or creature you control. Create a token that's a copy of it.\n{P}{P}{P} — Return each nonland, nontoken permanent to its owner's hand.",
+      "imageUri": "https://cards.scryfall.io/normal/front/f/5/f5713bb4-bdd9-4253-b6b9-e590532ed773.jpg?1783910844",
+      "tags": [
+        "wipe"
+      ]
+    },
+    "Sheltering Landscape": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "{T}: Add {C}.\n{T}, Sacrifice this land: Search your library for a basic Mountain, Forest, or Plains card, put it onto the battlefield tapped, then shuffle.\nCycling {R}{G}{W} ({R}{G}{W}, Discard this card: Draw a card.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/0/f/0fe070f4-8877-4280-b8fd-869f3ac34ab6.jpg?1783911238",
+      "tags": [
+        "tapped_land"
+      ]
+    },
+    "Shinestriker": {
+      "manaCost": "{4}{U}{U}",
+      "cmc": 6,
+      "typeLine": "Creature — Elemental",
+      "oracleText": "Flying\nVivid — When this creature enters, draw cards equal to the number of colors among permanents you control.",
+      "imageUri": "https://cards.scryfall.io/normal/front/2/1/214e78f9-5364-49ab-b17e-0c76549c583e.jpg?1783904479",
+      "tags": [
+        "draw"
+      ]
+    },
+    "Sol Ring": {
+      "manaCost": "{1}",
+      "cmc": 1,
+      "typeLine": "Artifact",
+      "oracleText": "{T}: Add {C}{C}.",
+      "imageUri": "https://cards.scryfall.io/normal/front/8/e/8ee443cc-e17a-493b-9c93-1f9e141a30e4.jpg?1789644446",
+      "tags": [
+        "fast_mana",
+        "ramp"
+      ]
+    },
+    "Spara's Headquarters": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land — Forest Plains Island",
+      "oracleText": "({T}: Add {G}, {W}, or {U}.)\nThis land enters tapped.\nCycling {3} ({3}, Discard this card: Draw a card.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/7/3/7363f1fb-9af3-4212-921f-d59533faf0e5.jpg?1783923052",
+      "tags": [
+        "tapped_land"
+      ]
+    },
+    "Spider-Sense": {
+      "manaCost": "{1}{U}",
+      "cmc": 2,
+      "typeLine": "Instant",
+      "oracleText": "Web-slinging {U} (You may cast this spell for {U} if you also return a tapped creature you control to its owner's hand.)\nCounter target instant spell, sorcery spell, or triggered ability.",
+      "imageUri": "https://cards.scryfall.io/normal/front/4/4/4499a25b-f4a5-4f2c-9ebd-bc68c7840b39.jpg?1783905348",
+      "tags": [
+        "counterspell",
+        "removal"
+      ]
+    },
+    "Steam Vents": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land — Island Mountain",
+      "oracleText": "({T}: Add {U} or {R}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+      "imageUri": "https://cards.scryfall.io/normal/front/a/8/a83903c7-fd51-4526-aed2-359e946fea36.jpg?1784036844",
+      "tags": [
+        "clean_fixing_land"
+      ]
+    },
+    "Stomping Ground": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land — Mountain Forest",
+      "oracleText": "({T}: Add {R} or {G}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+      "imageUri": "https://cards.scryfall.io/normal/front/1/e/1ee8255a-44f6-4faa-9843-15432bf751ea.jpg?1784065855",
+      "tags": [
+        "clean_fixing_land"
+      ]
+    },
+    "Sublime Epiphany": {
+      "manaCost": "{4}{U}{U}",
+      "cmc": 6,
+      "typeLine": "Instant",
+      "oracleText": "Choose one or more —\n• Counter target spell.\n• Counter target activated or triggered ability.\n• Return target nonland permanent to its owner's hand.\n• Create a token that's a copy of target creature you control.\n• Target player draws a card.",
+      "imageUri": "https://cards.scryfall.io/normal/front/0/f/0f7d3839-0bc3-402b-b9ea-c903f82d39da.jpg?1783907098",
+      "tags": [
+        "counterspell",
+        "removal"
+      ]
+    },
+    "Sun Titan": {
+      "manaCost": "{4}{W}{W}",
+      "cmc": 6,
+      "typeLine": "Creature — Giant",
+      "oracleText": "Vigilance\nWhenever this creature enters or attacks, you may return target permanent card with mana value 3 or less from your graveyard to the battlefield.",
+      "imageUri": "https://cards.scryfall.io/normal/front/3/d/3d6eacf2-f6c7-4ede-b5a5-7463602699ae.jpg?1783903797",
+      "tags": [
+        "recursion"
+      ]
+    },
+    "Sundial of the Infinite": {
+      "manaCost": "{2}",
+      "cmc": 2,
+      "typeLine": "Artifact",
+      "oracleText": "{1}, {T}: End the turn. Activate only during your turn. (Exile all spells and abilities from the stack. Discard down to your maximum hand size. Damage wears off, and \"this turn\" and \"until end of turn\" effects end.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/3/6/36d3da9c-cb7a-4cea-b6e6-6722bd16c73c.jpg?1783941047",
+      "tags": []
+    },
+    "Temple Garden": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land — Forest Plains",
+      "oracleText": "({T}: Add {G} or {W}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+      "imageUri": "https://cards.scryfall.io/normal/front/b/9/b9b0589d-f327-46a7-8bac-06b7654c547a.jpg?1784036854",
+      "tags": [
+        "clean_fixing_land"
+      ]
+    },
+    "Terramorphic Expanse": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.",
+      "imageUri": "https://cards.scryfall.io/normal/front/a/8/a81f924b-0527-4311-8120-9bfff71524f6.jpg?1783903191",
+      "tags": [
+        "tapped_land"
+      ]
+    },
+    "The Unagi of Kyoshi Island": {
+      "manaCost": "{3}{U}{U}",
+      "cmc": 5,
+      "typeLine": "Legendary Creature — Serpent",
+      "oracleText": "Flash\nWard—Waterbend {4}. (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {4}. They can tap their artifacts and creatures to help. Each one pays for {1}.)\nWhenever an opponent draws their second card each turn, you draw two cards.",
+      "imageUri": "https://cards.scryfall.io/normal/front/0/e/0ecd8b38-9ee5-41a5-9b93-21c33fc1a6ff.jpg?1783904980",
+      "tags": [
+        "draw"
+      ]
+    },
+    "Tranquil Landscape": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "{T}: Add {C}.\n{T}, Sacrifice this land: Search your library for a basic Forest, Plains, or Island card, put it onto the battlefield tapped, then shuffle.\nCycling {G}{W}{U} ({G}{W}{U}, Discard this card: Draw a card.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/1/1/113f48b9-a972-4e2c-af95-05ab078e01f2.jpg?1783911233",
+      "tags": [
+        "tapped_land"
+      ]
+    },
+    "Vibrant Cityscape": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.",
+      "imageUri": "https://cards.scryfall.io/normal/front/b/5/b5e7cdb4-7b4d-4c6c-b016-d6cd3f9a04f2.jpg?1783904145",
+      "tags": [
+        "tapped_land"
+      ]
+    },
+    "Wargate": {
+      "manaCost": "{X}{G}{W}{U}",
+      "cmc": 3,
+      "typeLine": "Sorcery",
+      "oracleText": "Search your library for a permanent card with mana value X or less, put it onto the battlefield, then shuffle.",
+      "imageUri": "https://cards.scryfall.io/normal/front/8/f/8f4fe11d-c404-489a-b17f-34f33b1597e8.jpg?1783942412",
+      "tags": [
+        "tutor"
+      ]
+    },
+    "Wild Growth": {
+      "manaCost": "{G}",
+      "cmc": 1,
+      "typeLine": "Enchantment — Aura",
+      "oracleText": "Enchant land\nWhenever enchanted land is tapped for mana, its controller adds an additional {G}.",
+      "imageUri": "https://cards.scryfall.io/normal/front/4/7/47260e7c-29bf-46f1-a029-9da7bbb418b5.jpg?1783912983",
+      "tags": []
+    },
+    "Windswept Heath": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Forest or Plains card, put it onto the battlefield, then shuffle.",
+      "imageUri": "https://cards.scryfall.io/normal/front/b/d/bd1d13f7-fd38-4f0b-a8e0-1eac78668117.jpg?1783911233",
+      "tags": [
+        "clean_fixing_land"
+      ]
+    },
+    "Wooded Foothills": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Mountain or Forest card, put it onto the battlefield, then shuffle.",
+      "imageUri": "https://cards.scryfall.io/normal/front/4/e/4e11ea8a-f895-438d-a3b7-f070238e4161.jpg?1783911232",
+      "tags": [
+        "clean_fixing_land"
+      ]
+    }
+  }
+}

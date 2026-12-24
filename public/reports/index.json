@@ -1,0 +1,64 @@
+[
+  {
+    "id": "danny-pink",
+    "deckHash": "b55543cddc47f9d2",
+    "runNumber": 1,
+    "filename": "danny-pink.json",
+    "deckName": "Danny Pink",
+    "commanders": [
+      "Danny Pink"
+    ],
+    "colorIdentity": [
+      "U"
+    ],
+    "officialBracket": 4,
+    "officialBracketName": "High-Power",
+    "bandLabel": "Tight B4",
+    "mode": "local-native",
+    "createdAt": "2026-12-22T23:50:29.962Z"
+  },
+  {
+    "id": "toph-hardheaded-teacher-mono-red",
+    "deckHash": "c85c12a2ab6b82cf",
+    "runNumber": 1,
+    "filename": "toph-hardheaded-teacher-mono-red.json",
+    "deckName": "Toph, Hardheaded Teacher (Mono-Red)",
+    "commanders": [
+      "Toph, Hardheaded Teacher"
+    ],
+    "colorIdentity": [
+      "R",
+      "G"
+    ],
+    "rule0ColorIdentity": [
+      "R"
+    ],
+    "officialBracket": 4,
+    "officialBracketName": "High-Power",
+    "bandLabel": "B3 \u2192 B4",
+    "mode": "local-native",
+    "createdAt": "2026-12-22T23:50:29.241Z"
+  },
+  {
+    "id": "fourteenth-doctor-adric",
+    "deckHash": "bcf4277a27fee41f",
+    "runNumber": 2,
+    "filename": "fourteenth-doctor-adric.json",
+    "deckName": "Fourteenth Doctor & Adric",
+    "commanders": [
+      "The Fourteenth Doctor",
+      "Adric, Mathematical Genius"
+    ],
+    "colorIdentity": [
+      "W",
+      "U",
+      "R",
+      "G"
+    ],
+    "officialBracket": 2,
+    "officialBracketName": "Battlecruiser",
+    "bandLabel": "B2 \u2192 B3",
+    "mode": "local-native",
+    "createdAt": "2026-12-22T21:28:25.783Z"
+  }
+]

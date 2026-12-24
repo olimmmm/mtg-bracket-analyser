@@ -1,0 +1,48 @@
+:root {
+  /* Obsidian & Antique Brass Dark Editorial Palette */
+  --bg-obsidian: #0f1013;
+  --bg-surface: #16181c;
+  --bg-surface-raised: #1d2026;
+  --bg-surface-sunk: #111317;
+  --bg-overlay: rgba(12, 13, 16, 0.84);
+
+  /* Ink */
+  --ink-parchment: #ece6db;
+  --ink-secondary: #b9b1a3;
+  --ink-muted: #847d72;
+
+  /* Hairlines & Depth */
+  --border-subtle: rgba(236, 230, 219, 0.08);
+  --border-strong: rgba(236, 230, 219, 0.16);
+  --shadow-elevated: 0 18px 44px rgba(0, 0, 0, 0.45);
+  --shadow-card: 0 6px 20px rgba(0, 0, 0, 0.28);
+
+  /* Editorial & Lens Accents (zero purple-on-dark) */
+  --accent-brass: #c89b54;
+  --accent-brass-soft: rgba(200, 155, 84, 0.14);
+  --axis-velocity: #d97742;
+  --axis-velocity-soft: rgba(217, 119, 66, 0.15);
+  --axis-reliability: #3d9984;
+  --axis-reliability-soft: rgba(61, 153, 132, 0.15);
+  --axis-rudeness: #c94f4f;
+  --axis-rudeness-soft: rgba(201, 79, 79, 0.15);
+
+  /* Bracket semantic hues */
+  --bracket-1: #6ba69d;
+  --bracket-2: #73a66f;
+  --bracket-3: #c89b54;
+  --bracket-4: #d97742;
+  --bracket-5: #c94f4f;
+
+  /* Typography */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing & Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --max-content: 1240px;
+  --transition-fast: 160ms ease;
+}

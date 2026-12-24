@@ -1,0 +1,97 @@
+Commander
+1 The Fourteenth Doctor
+1 Adric, Mathematical Genius
+
+Deck
+1 Aerial Extortionist
+1 Angel of Indemnity
+1 Arid Mesa
+1 Auton Soldier
+1 Avacyn's Pilgrim
+1 Battle Angels of Tyr
+1 Birds of Paradise
+1 Blade of Selves
+1 Bloom Tender
+1 Boreal Druid
+1 Bountiful Landscape
+1 Breeding Pool
+1 Bring to Light
+1 Broodbirth Viper
+1 City of Brass
+1 Clever Concealment
+1 Command Tower
+1 Conclave Evangelist
+1 Consign to Memory
+1 Corporeal Projection
+1 Delighted Halfling
+1 Discontinuity
+1 Dolmen Gate
+1 Elturel Survivors
+1 Elvish Mystic
+1 Escape Tunnel
+1 Evolving Wilds
+1 Exotic Orchard
+1 Fabled Passage
+1 Faeburrow Elder
+1 Flooded Strand
+3 Forest
+1 Fyndhorn Elves
+1 Galadriel's Dismissal
+1 Gallifrey Falls/No More
+1 Goldlust Triad
+1 Hallowed Fountain
+1 Hammers of Moradin
+1 Heartwood Crafter
+1 Herald of the Host
+1 Horizon of Progress
+1 Ironwill Forger
+3 Island
+1 Katara's Reversal
+1 Llanowar Elves
+1 Lórien Revealed
+1 Louisoix's Sacrifice
+1 Mana Confluence
+1 Mandate of Peace
+1 Marang River Regent
+1 March of Swirling Mist
+1 Merciful Mandate
+1 Misty Rainforest
+1 Mountain
+1 Multiversal Passage
+1 Nacatl War-Pride
+1 Noble Hierarch
+1 Ohran Frostfang
+1 Omen Hawker
+1 Overlord of the Floodpits
+1 Path to Exile
+1 Perch Protection
+1 Perilous Landscape
+3 Plains
+1 Prismatic Vista
+1 Professor Hulk
+1 Quantum Misalignment
+1 Reconnaissance
+1 Sacred Foundry
+1 Scalding Tarn
+1 Scion of Calamity
+1 Scurry of Squirrels
+1 Season of Weaving
+1 Sheltering Landscape
+1 Shinestriker
+1 Sol Ring
+1 Spara's Headquarters
+1 Spider-Sense
+1 Steam Vents
+1 Stomping Ground
+1 Sublime Epiphany
+1 Sun Titan
+1 Sundial of the Infinite
+1 Temple Garden
+1 Terramorphic Expanse
+1 The Unagi of Kyoshi Island
+1 Tranquil Landscape
+1 Vibrant Cityscape
+1 Wargate
+1 Wild Growth
+1 Windswept Heath
+1 Wooded Foothills

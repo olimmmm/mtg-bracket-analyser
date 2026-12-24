@@ -1,0 +1,1536 @@
+{
+  "id": "danny-pink",
+  "deckHash": "b55543cddc47f9d2",
+  "runNumber": 1,
+  "scaleMax": 12,
+  "createdAt": "2026-12-22T23:50:29.962Z",
+  "deckName": "Danny Pink",
+  "sourceType": "paste",
+  "mode": "local-native",
+  "commanders": [
+    {
+      "name": "Danny Pink",
+      "manaCost": "{3}{U}",
+      "typeLine": "Legendary Creature — Human Soldier Advisor",
+      "colorIdentity": [
+        "U"
+      ],
+      "artCropUri": "https://cards.scryfall.io/art_crop/front/b/f/bf5e0a50-304c-4b3f-b5f7-1ca1213c0282.jpg?1783914672",
+      "imageUri": "https://cards.scryfall.io/normal/front/b/f/bf5e0a50-304c-4b3f-b5f7-1ca1213c0282.jpg?1783914672"
+    }
+  ],
+  "colorIdentity": [
+    "U"
+  ],
+  "verdict": {
+    "officialBracket": 4,
+    "officialBracketName": "High-Power",
+    "typicalBracket": 4,
+    "ceilingBracket": 4,
+    "bandLabel": "Tight B4",
+    "playstyle": "Hybrid",
+    "tldr": "A tight Bracket 4 mono-blue counter and proliferate engine backed by fast artifact mana, two-card draw loops, repeatable extra turns, and table-wide poison finishes. Deliberate restraint on tutors, Thassa's Oracle, and free countermagic density keeps it squarely in High-Power rather than Bracket 5.",
+    "calibrationNuance": null
+  },
+  "coordinates": {
+    "typical": {
+      "velocity": 7,
+      "reliability": 7.2,
+      "rudeness": 5.2
+    },
+    "ceiling": {
+      "velocity": 8.5,
+      "reliability": 8.5,
+      "rudeness": 8
+    },
+    "spanMagnitude": 3.43
+  },
+  "identityAndWhimsy": {
+    "deckIdentity": "This is a high-power mono-blue +1/+1 counter, artifact, and proliferate engine built around Danny Pink that turns cheap creatures and counter-placement triggers into a relentless card-draw machine. Backed by fast artifact mana and tempo-efficient countermagic, it pivots from board-based value into two-card draw loops, extra-turn locks, or sudden table-wide poison kills.",
+    "gamePlanArc": "Early turns deploy fast mana (Mana Vault, Mox Diamond, Mox Opal, Sol Ring) alongside cheap counter-friendly creatures like Benthic Biomancer, Steel Overseer, or Lighthouse Chronologist. By turns 3–4, Danny Pink pairs with repeatable counter and proliferate engines (Iron Spider, Stark Upgrade, Flux Channeler, Dreamtide Whale) to draw cards across every turn cycle while holding up cheap protection. By turns 5–7, the list converts that advantage into a decisive finish via a Pensive Professor loop, chained extra turns, or a Prologue to Phyresis proliferate storm.",
+    "primaryWinConditions": [
+      "Two-card draw and loot loops pairing Pensive Professor or Benthic Biomancer with Iron Man, Armored Avenger or Lyla, Holographic Assistant to dig through the deck and grow a lethal threat, pivoting into Walking Ballista or Sage of Hours.",
+      "Repeatable extra-turn locks using Lighthouse Chronologist (proliferated to Level 7+) or Sage of Hours reloaded with five counters per turn.",
+      "Table-wide poison kills starting from Prologue to Phyresis or Inkmoth Nexus and closed out by Radstorm, Expansion Algorithm, or Inexorable Tide."
+    ],
+    "signatureSynergies": [
+      {
+        "cards": [
+          "Pensive Professor",
+          "Iron Man, Armored Avenger",
+          "Lyla, Holographic Assistant"
+        ],
+        "note": "Unlike Danny Pink, Pensive Professor has no once-per-turn cap on its counter-to-draw trigger. Pairing it with Iron Man or Lyla draws as much of the library as desired while growing a massive creature, stopping cleanly by targeting another creature on the final trigger."
+      },
+      {
+        "cards": [
+          "Danny Pink",
+          "Steel Overseer",
+          "Iron Spider, Stark Upgrade",
+          "Dreamtide Whale"
+        ],
+        "note": "Instant-speed counter distribution and opponent-turn proliferate triggers let Danny Pink's granted ability draw a fresh wave of cards on every player's turn, turning a modest creature board into a runaway engine."
+      },
+      {
+        "cards": [
+          "Lighthouse Chronologist",
+          "Sage of Hours",
+          "Inexorable Tide",
+          "Radstorm"
+        ],
+        "note": "Proliferating level counters accelerates Lighthouse Chronologist to Level 7+ without paying full mana, while mass proliferate and Iron Man or Lyla easily reload Sage of Hours to lock out the table."
+      }
+    ],
+    "petCards": [
+      "Wild Unraveling",
+      "The Monumental Facade",
+      "Tyrite Sanctum",
+      "The Eternity Elevator"
+    ],
+    "restraintNotes": [
+      "Skips Thassa's Oracle, Laboratory Maniac, and Jace, Wielder of Mysteries despite running two-card draw-your-deck loops, forcing wins through Walking Ballista, extra turns, poison, or combat.",
+      "Keeps tutors minimal (Muddle the Mixture, Inventors' Fair, Urza's Saga) with no Mystical Tutor, Fabricate, or Whir of Invention.",
+      "Omits generic mono-blue staples and stax locks like Force of Will, Force of Negation, Rhystic Study, Mystic Remora, and Back to Basics."
+    ],
+    "whimsySummary": "Even with a full Bracket 4 fast-mana and combo ceiling, the list commits to offbeat counter-placement tech like Wild Unraveling and The Monumental Facade while leaving out several generic mono-blue goodstuff staples."
+  },
+  "lensBreakdown": {
+    "velocity": {
+      "typicalScore": 7,
+      "ceilingScore": 8.5,
+      "speed": "Fast mana (Mana Vault, Mox Diamond, Mox Opal, Sol Ring) and a low curve set up a reliable turns 5–7 clock, with nut draws threatening an extra-turn lock or combo finish by turn 5.",
+      "suddenness": "While combat lines require building a board, Prologue to Phyresis into Radstorm or Expansion Algorithm and two-card Pensive Professor loops can end the game from modest board states in a single turn cycle.",
+      "interaction": "Free and one-mana stack answers like Fierce Guardianship, An Offer You Can't Refuse, Stubborn Denial, and Slip Out the Back protect the engine without slowing deployment.",
+      "summary": "Fast artifact mana, an ultra-low curve, and tempo-positive interaction give the deck a purposeful mid-game clock with an abrupt top-end ceiling.",
+      "keyCards": [
+        "Mox Diamond",
+        "Mana Vault",
+        "Sage of Hours",
+        "Prologue to Phyresis",
+        "Radstorm"
+      ]
+    },
+    "reliability": {
+      "typicalScore": 7.2,
+      "ceilingScore": 8.5,
+      "recoveryStickiness": "Graveyard recursion is light, but mass phasing via Ripples of Potential, death-trigger payoffs like Chasm Skulker, and overlapping artifact and creature engines help the board stick.",
+      "protection": "The defensive suite is stout, layering Fierce Guardianship, Mana Drain, Stubborn Denial, Slip Out the Back, and Ripples of Potential to shield key combo pieces.",
+      "consistency": "A low curve, redundant counter-draw engines, and flexible tutors (Muddle the Mixture, Urza's Saga, Inventors' Fair) keep draws smooth, tempered slightly by a heavy colorless utility-land count and reliance on Danny Pink for peak draw velocity.",
+      "summary": "Redundant draw engines, targeted tutors, and layered protection keep the list consistent and resilient, with only minor utility-land pip tension.",
+      "keyCards": [
+        "Danny Pink",
+        "Ripples of Potential",
+        "Fierce Guardianship",
+        "Muddle the Mixture",
+        "Iron Man, Armored Avenger"
+      ]
+    },
+    "rudeness": {
+      "typicalScore": 5.2,
+      "ceilingScore": 8,
+      "overhead": "Tracking Danny Pink's once-per-turn draw trigger across every creature on every player's turn—alongside mixed counter types and proliferate chains—creates substantial table bookkeeping.",
+      "disruption": "It avoids traditional stax locks, but pairs efficient countermagic and Cyclonic Rift with repeatable extra-turn loops (Sage of Hours, Lighthouse Chronologist) and instant-speed table-wide poison kills.",
+      "readability": "Webbed counter synergies, Agatha's Soul Cauldron ability sharing, and sudden proliferate spikes make it hard for opponents to tell when lethal poison or infinite turns are live.",
+      "summary": "Table friction starts moderate from dense trigger tracking and sharp countermagic, then spikes steeply when extra-turn locks or instant-speed poison storms come online.",
+      "keyCards": [
+        "Sage of Hours",
+        "Lighthouse Chronologist",
+        "Cyclonic Rift",
+        "Prologue to Phyresis",
+        "Agatha's Soul Cauldron"
+      ]
+    },
+    "floorVsCeilingSummary": "Typical games unfold as a smooth, well-protected mid-game value engine that buries the table in cards, while ceiling draws with fast mana, two-card draw loops, extra-turn locks, or Radstorm poison lines close games abruptly.",
+    "focusAndCohesion": {
+      "level": "Tight",
+      "headline": "Cohesive Low-Curve Engine with Spiky Combo Finishes",
+      "diplomaticNote": "Nearly every slot reinforces counters, artifacts, proliferate, or cheap protection, giving the deck a remarkably unified chassis with minimal wasted motion. The main Floor-to-Ceiling stretch comes from fast mana, extra-turn chains, and instant-speed poison kills sitting atop an otherwise synergy-driven creature engine."
+    },
+    "cardQualityNote": "The core counter-and-proliferate engine is built organically around Danny Pink, while the supporting shell—fast artifact mana, free and cheap countermagic, Cyclonic Rift, and compact combo finishers—reflects selective, high-efficiency card choices.",
+    "manaFixingNote": "Being mono-blue eliminates color-fixing friction and keeps almost every land untapped, though running ten colorless utility lands can occasionally pinch double-blue costs like Mana Drain or Cyclonic Rift."
+  },
+  "streamTensions": [
+    {
+      "severity": "tension",
+      "title": "Synergy-First Creature Engine vs. Abrupt Non-Combat Closers",
+      "detail": "Early turns play like an interactive, board-based counter-value deck, which can mask how suddenly it pivots into two-card draw loops, repeatable extra turns, or instant-speed poison kills. Flagging the fast mana, extra-turn engines, and Prologue to Phyresis lines up front sets clear expectations at a Bracket 4 table."
+    }
+  ],
+  "rulesSummary": {
+    "hardFloor": 4,
+    "hardFloorLabel": "Bracket 4 (High-Power)",
+    "floorReasons": [
+      "6 Game Changers exceeds Bracket 3 cap of 3 (within Bracket 4 cap of 6).",
+      "3 Permanent Fast Mana Game Changers (Mana Vault, Mox Diamond, Mox Opal) — prohibited in Bracket 3 under Dec 14, 2026 rules.",
+      "3 definite 2-card combos (Pensive Professor + Iron Man, Armored Avenger; Pensive Professor + Lyla, Holographic Assistant) — prohibited in Bracket 3 under Dec 14, 2026 rules.",
+      "Found 2 extra-turn cards (Lighthouse Chronologist, Sage of Hours), triggering the Dec 2026 \"multiple additional turns\" intent check (Bracket 4+ floor)."
+    ],
+    "gameChangers": [
+      {
+        "name": "Mana Vault",
+        "category": "Permanent Fast Mana",
+        "isPermanentFastMana": true,
+        "source": "Dec 2026 List + Scryfall + Spellbook"
+      },
+      {
+        "name": "Mox Diamond",
+        "category": "Permanent Fast Mana",
+        "isPermanentFastMana": true,
+        "source": "Dec 2026 List + Scryfall + Spellbook"
+      },
+      {
+        "name": "Mox Opal",
+        "category": "Permanent Fast Mana",
+        "isPermanentFastMana": true,
+        "source": "Dec 2026 List + Scryfall + Spellbook"
+      },
+      {
+        "name": "Cyclonic Rift",
+        "category": "Disruption",
+        "isPermanentFastMana": false,
+        "source": "Dec 2026 List + Scryfall + Spellbook"
+      },
+      {
+        "name": "Fierce Guardianship",
+        "category": "Disruption",
+        "isPermanentFastMana": false,
+        "source": "Dec 2026 List + Scryfall + Spellbook"
+      },
+      {
+        "name": "Mana Drain",
+        "category": "Resource Advantage",
+        "isPermanentFastMana": false,
+        "source": "Dec 2026 List + Scryfall + Spellbook"
+      }
+    ],
+    "permanentFastManaCount": 3,
+    "totalGameChangerCount": 6,
+    "hasSolRing": true,
+    "combos": {
+      "twoCardDefinite": [
+        {
+          "id": "7414-7811",
+          "uses": [
+            "Pensive Professor",
+            "Iron Man, Armored Avenger"
+          ],
+          "produces": [
+            "Infinite card draw",
+            "Infinite draw triggers",
+            "Near-infinite +1/+1 counters on a creature"
+          ],
+          "manaNeeded": "",
+          "speed": 5,
+          "description": "Draw a card.\nIron Man triggers, putting a +1/+1 counter on Pensive Professor.\nPensive Professor triggers, causing you to draw a card.\nRepeat from step 2.",
+          "prerequisites": "You have a way to draw a card.",
+          "definitelyTwoCard": true,
+          "arguablyTwoCard": true,
+          "massLandDenial": false,
+          "extraTurn": false,
+          "lock": false
+        },
+        {
+          "id": "6822-7414",
+          "uses": [
+            "Pensive Professor",
+            "Lyla, Holographic Assistant"
+          ],
+          "produces": [
+            "Infinite card draw",
+            "Infinite draw triggers",
+            "Near-infinite +1/+1 counters on a creature"
+          ],
+          "manaNeeded": "",
+          "speed": 5,
+          "description": "Draw a card.\nLyla triggers, putting a +1/+1 counter on Pensive Professor.\nPensive Professor triggers, causing you to draw a card.\nRepeat from step 2.",
+          "prerequisites": "You have a way to draw a card.",
+          "definitelyTwoCard": true,
+          "arguablyTwoCard": true,
+          "massLandDenial": false,
+          "extraTurn": false,
+          "lock": false
+        },
+        {
+          "id": "2541-6822",
+          "uses": [
+            "Lyla, Holographic Assistant",
+            "Benthic Biomancer"
+          ],
+          "produces": [
+            "Infinite card draw",
+            "Infinite draw triggers",
+            "Near-infinite +1/+1 counters on a creature"
+          ],
+          "manaNeeded": "",
+          "speed": 5,
+          "description": "Draw a card.\nLyla triggers, putting a +1/+1 counter on Benthic Biomancer.\nBenthic Biomancer triggers, causing you to loot.\nRepeat from step 2.",
+          "prerequisites": "You have a way to draw a card.",
+          "definitelyTwoCard": true,
+          "arguablyTwoCard": true,
+          "massLandDenial": false,
+          "extraTurn": false,
+          "lock": false
+        }
+      ],
+      "twoCardArguable": [
+        {
+          "id": "1131-7873",
+          "uses": [
+            "Prologue to Phyresis",
+            "Expansion Algorithm"
+          ],
+          "produces": [
+            "Win the game"
+          ],
+          "manaNeeded": "{10}{U}{U}{U}",
+          "speed": 1,
+          "description": "Cast Prologue to Phyresis by paying {1}{U}, causing each opponent to get a poison counter and you to draw a card.\nCast Expansion Algorithm by paying {9}{U}{U}, proliferating nine times and causing each opponent to get nine poison counters.\nEach opponent loses the game due to having ten poison counters.",
+          "prerequisites": "Your library isn't empty.",
+          "definitelyTwoCard": false,
+          "arguablyTwoCard": true,
+          "massLandDenial": false,
+          "extraTurn": false,
+          "lock": false
+        }
+      ],
+      "threePlusCard": [],
+      "totalFound": 4,
+      "source": "estimate-bracket"
+    },
+    "massLandDenial": {
+      "flaggedCards": [],
+      "flaggedCombos": [],
+      "hasMLD": false
+    },
+    "extraTurns": {
+      "cards": [
+        "Lighthouse Chronologist",
+        "Sage of Hours"
+      ],
+      "comboExtraTurns": [],
+      "recursionPieceCount": 1,
+      "flagsMultipleIntent": true,
+      "recursionWarning": false,
+      "note": "Found 2 extra-turn cards (Lighthouse Chronologist, Sage of Hours), triggering the Dec 2026 \"multiple additional turns\" intent check (Bracket 4+ floor)."
+    },
+    "bannedCards": [],
+    "stats": {
+      "totalCards": 100,
+      "commanderCount": 1,
+      "nonLandCount": 65,
+      "landCount": 35,
+      "basicLandCount": 17,
+      "nonBasicLandCount": 18,
+      "tappedLandCount": 1,
+      "tappedLandRatio": 0.029,
+      "cleanFixingLandCount": 0,
+      "colorlessUtilityLandCount": 10,
+      "avgCmcNonLand": 2.05,
+      "avgCmcAll": 1.46,
+      "manaCurve": {
+        "0": 8,
+        "1": 10,
+        "2": 28,
+        "3": 11,
+        "4": 6,
+        "5": 2,
+        "6": 0,
+        "7+": 0
+      },
+      "typeBreakdown": {
+        "Creature": 33,
+        "Instant": 16,
+        "Sorcery": 1,
+        "Artifact": 31,
+        "Enchantment": 1,
+        "Planeswalker": 0,
+        "Battle": 0,
+        "Land": 35
+      },
+      "functionCounts": {
+        "ramp": 15,
+        "fastMana": 4,
+        "draw": 12,
+        "removal": 10,
+        "counterspell": 6,
+        "wipe": 1,
+        "tutor": 3,
+        "recursion": 0,
+        "protection": 5
+      }
+    }
+  },
+  "streams": {
+    "stream1": {
+      "deckIdentity": "This is a high-power mono-blue +1/+1 counter, artifact, and proliferate engine built around Danny Pink that turns cheap creatures and counter-distribution effects into a massive card-draw machine. Backed by fast artifact mana and efficient countermagic, it closes games through two-card draw-and-counter loops, extra-turn locks, or sudden table-wide poison kills.",
+      "gamePlanArc": "Early turns deploy fast mana (Mana Vault, Mox Diamond, Mox Opal, Sol Ring), cost reducers, and cheap counter-friendly creatures like Benthic Biomancer, Ledger Shredder, Steel Overseer, or Lighthouse Chronologist. By turns 3–4, Danny Pink hits the board alongside repeatable counter engines (Iron Spider, Stark Upgrade, Flux Channeler, Dreamtide Whale, Surge Conductor) to draw several cards per turn cycle while holding up cheap protection and counterspells. In the mid-to-late game (turns 5–7), the deck converts its board and hand advantage into a decisive finish via a Pensive Professor or Benthic Biomancer loop with Iron Man, Armored Avenger or Lyla, Holographic Assistant, repeated extra turns from Sage of Hours or Lighthouse Chronologist, or a Prologue to Phyresis proliferate chain.",
+      "primaryWinConditions": [
+        "Two-card draw/loot loops with Pensive Professor (or Benthic Biomancer) plus Iron Man, Armored Avenger or Lyla, Holographic Assistant to draw through the deck and generate arbitrary +1/+1 counters, converting into lethal Walking Ballista damage, infinite Sage of Hours turns, or flying combat damage via Iron Man.",
+        "Extra-turn locks using Lighthouse Chronologist (accelerated to Level 7+ via proliferate) or Sage of Hours (fed 5+ counters per turn via Iron Man, Armored Avenger, Lyla, Holographic Assistant, Steel Overseer, or mass proliferate).",
+        "Table-wide poison kills starting from Prologue to Phyresis or an Inkmoth Nexus pumped with counters, finished by mass proliferate effects like Radstorm, Expansion Algorithm, Inexorable Tide, Flux Channeler, and Dreamtide Whale.",
+        "Overwhelming modified combat and Walking Ballista burn fueled by big-mana lands and artifacts (Nykthos, Shrine to Nyx, Uthros, Titanic Godcore, The Eternity Elevator, Astral Cornucopia) and cleared by an overloaded Cyclonic Rift."
+      ],
+      "holisticBracket": 4,
+      "holisticRange": {
+        "typical": 4,
+        "ceiling": 4
+      },
+      "expectedTurnClock": {
+        "singlePlayerElimination": "Turns 5-6",
+        "tableWinOrLock": "Turns 5-7",
+        "summary": "Fast mana starts (Mana Vault, Mox Diamond, Mox Opal, Sol Ring) and a 2.05 average mana value let the deck assemble a two-card combo, extra-turn lock, or proliferate-poison kill by turns 5–6, while early removal aimed at Danny Pink or creature wipes can stretch the clock to turns 7–8."
+      },
+      "subtleIntentSignals": [
+        "Sits at the exact Bracket 4 Game Changer ceiling with 6 Game Changers including all 3 allowed Permanent Fast Mana pieces (Mana Vault, Mox Diamond, Mox Opal) alongside Cyclonic Rift, Fierce Guardianship, and Mana Drain.",
+        "Contains true two-card combos in Pensive Professor + Iron Man, Armored Avenger or Lyla, Holographic Assistant (draw as much of the deck as desired while growing a creature arbitrarily large, stopping by targeting another creature on the final trigger), plus Benthic Biomancer + Iron Man or Lyla for infinite looting and power.",
+        "Explicitly built to take multiple extra turns with both Lighthouse Chronologist and Sage of Hours backed by a dense proliferate and counter-placement package.",
+        "Muddle the Mixture doubles as interaction and a 2-MV tutor that finds Sage of Hours, Lighthouse Chronologist, Steel Overseer, Agatha's Soul Cauldron, Prologue to Phyresis, Cyclonic Rift, or Mana Drain.",
+        "Prologue to Phyresis plus Radstorm, Expansion Algorithm, or Inexorable Tide creates a compact non-combat table kill that bypasses life totals and creature stalls."
+      ],
+      "signatureCardsAndSynergies": [
+        {
+          "cards": [
+            "Pensive Professor",
+            "Iron Man, Armored Avenger",
+            "Lyla, Holographic Assistant"
+          ],
+          "note": "Unlike Danny Pink, Pensive Professor has no once-per-turn cap on its counter-to-draw trigger, so pairing it with Iron Man or Lyla creates a two-card loop that draws as many cards as you want and builds an arbitrarily large creature before pivoting into Walking Ballista or Sage of Hours."
+        },
+        {
+          "cards": [
+            "Danny Pink",
+            "Steel Overseer",
+            "Iron Spider, Stark Upgrade",
+            "Dreamtide Whale"
+          ],
+          "note": "Instant-speed board-wide counters and opponent-turn proliferate triggers let Danny Pink draw a fresh batch of cards on every player's turn, turning a modest artifact-creature board into a relentless card-advantage engine."
+        },
+        {
+          "cards": [
+            "Lighthouse Chronologist",
+            "Sage of Hours",
+            "Inexorable Tide",
+            "Radstorm"
+          ],
+          "note": "Proliferating level counters accelerates Lighthouse Chronologist to Level 7+ without paying all the mana, while mass proliferate and Iron Man/Lyla easily reload Sage of Hours with five counters per turn to lock out the table."
+        }
+      ],
+      "whimsyAndRestraint": {
+        "petCards": [
+          "Wild Unraveling",
+          "The Monumental Facade",
+          "Tyrite Sanctum",
+          "Lost Jitte"
+        ],
+        "restraintNotes": [
+          "Skips Thassa's Oracle, Laboratory Maniac, and Jace, Wielder of Mysteries despite running two-card draw-your-deck loops, forcing the deck to win through Walking Ballista, extra turns, poison, or combat.",
+          "Runs a very light tutor suite (only Muddle the Mixture, Inventors' Fair, and Urza's Saga) with no Mystical Tutor, Whir of Invention, Fabricate, or Transmute Artifact.",
+          "Omits cEDH stack-war staples and stax locks like Force of Will, Force of Negation, Rhystic Study, Mystic Remora, Back to Basics, and Isochron Scepter + Dramatic Reversal."
+        ],
+        "summary": "The brewer leans into clever counter-synergy tech—like using Wild Unraveling's blight cost or The Monumental Facade's oil counters to trigger Danny Pink—while deliberately leaving out Thassa's Oracle, heavy tutors, and free-counterspell density that would push the list toward Bracket 5."
+      },
+      "reasoning": "This deck is a clear Bracket 4 (High-Power) build. Structurally, it uses 6 Game Changers including 3 Permanent Fast Mana pieces (Mana Vault, Mox Diamond, Mox Opal), runs multiple two-card combos (Pensive Professor or Benthic Biomancer with Iron Man, Armored Avenger or Lyla, Holographic Assistant), and actively aims to chain extra turns with Lighthouse Chronologist and Sage of Hours—all of which rule out Bracket 3 and below. At the same time, its mono-blue creature-reliant engine, minimal tutor density, absence of Thassa's Oracle, and lack of free-interaction suites (no Force of Will, Force of Negation, or Pact of Negation) keep it comfortably in Bracket 4 rather than Bracket 5 Unlimited pods."
+    },
+    "stream2": {
+      "playstyle": "Hybrid",
+      "playstyleRationale": "The deck is primarily a dense, linear counter-and-proliferate draw engine, but Urza's Saga, Inventors' Fair, and Muddle the Mixture add targeted toolbox reach for key artifacts, protection, and combo finishers.",
+      "velocity": {
+        "typicalScore": 6,
+        "ceilingScore": 8.5,
+        "speed": "Typical draws snowball cards around the mid-game to close with evasive combat, poison, or extra turns, while fast-mana openers can lock out or poison the table in the early-to-mid turns.",
+        "suddenness": "While normal combat kills require building a board, Prologue to Phyresis into Radstorm or Expansion Algorithm and Sage of Hours or Lighthouse Chronologist with proliferate can convert from modest board states in a single turn cycle.",
+        "interaction": "Free and one-mana stack answers like Fierce Guardianship, An Offer You Can't Refuse, Stubborn Denial, and Slip Out the Back let the deck hold up protection almost immediately without slowing its own deployment.",
+        "summary": "Fast mana, an ultra-low curve, and tempo-positive interaction give this list a purposeful mid-game clock with a sharp, abrupt top-end ceiling.",
+        "keyCards": [
+          "Mox Diamond",
+          "Mana Vault",
+          "Sage of Hours",
+          "Prologue to Phyresis",
+          "Radstorm"
+        ]
+      },
+      "rudeness": {
+        "typicalScore": 5,
+        "ceilingScore": 8,
+        "overhead": "Tracking Danny Pink's once-per-turn draw trigger across every creature on every player's turn—alongside a wide mix of counter types and proliferate chains—creates heavy upkeep and sequencing overhead.",
+        "disruption": "It skips traditional stax locks, but pairs efficient countermagic and Cyclonic Rift with repeatable extra-turn loops via Sage of Hours and Lighthouse Chronologist plus instant-speed table-wide poison kills.",
+        "readability": "Webbed counter synergies, Agatha's Soul Cauldron ability sharing, and sudden proliferate spikes make it difficult for opponents to read when lethal poison or infinite turns are live.",
+        "summary": "Table friction starts moderately high from dense bookkeeping and sharp countermagic, then spikes steeply when extra-turn loops or instant-speed poison storms come online.",
+        "keyCards": [
+          "Sage of Hours",
+          "Lighthouse Chronologist",
+          "Cyclonic Rift",
+          "Prologue to Phyresis",
+          "Agatha's Soul Cauldron"
+        ]
+      },
+      "reliability": {
+        "typicalScore": 7,
+        "ceilingScore": 8.5,
+        "recoveryStickiness": "Graveyard recursion is light, but the deck maintains strong board presence through mass phasing, death-trigger token/draw payoffs like Chasm Skulker and Marketback Walker, and overlapping artifact and creature engines.",
+        "protection": "Even on an absolute format scale, the defensive suite is stout—combining Fierce Guardianship, Mana Drain, Stubborn Denial, Ripples of Potential, Slip Out the Back, Lazotep Plating, and Tyrite Sanctum.",
+        "consistency": "A very low curve, heavy counter-draw redundancy, and flexible tutors keep the engine humming, tempered only by a heavy colorless utility-land count that can occasionally pinch double-blue pips and some reliance on Danny Pink for peak draw velocity.",
+        "summary": "Redundant draw engines, targeted tutors, and layered protection make the deck highly consistent and resilient, with only minor utility-land pip tension.",
+        "keyCards": [
+          "Danny Pink",
+          "Ripples of Potential",
+          "Fierce Guardianship",
+          "Muddle the Mixture",
+          "Iron Man, Armored Avenger"
+        ]
+      },
+      "floorVsCeiling": "Typical games play as a smooth, well-protected mid-game value engine that buries the table in cards, whereas nut draws with fast mana, Iron Man or Lyla loops, extra-turn engines, or Radstorm poison lines push the ceiling sharply into explosive, abrupt finishes.",
+      "focusAndCohesion": {
+        "level": "Tight",
+        "headline": "Cohesive Low-Curve Engine with Spiky Combo Finishes",
+        "diplomaticNote": "Nearly every slot reinforces counters, artifacts, proliferate, or cheap protection, giving the deck a remarkably unified chassis with very little wasted motion. The main Floor-to-Ceiling stretch comes from fast mana, extra-turn chains, and instant-speed poison kills sitting atop an otherwise synergy-driven creature engine."
+      },
+      "cardQualityWithinPlan": "The core counter-and-proliferate plan is built organically around Danny Pink's trigger, but the supporting shell—fast mana, free and cheap countermagic, Cyclonic Rift, and efficient combo finishers—reflects highly selective, high-efficiency card choices.",
+      "themeWhimsyAndRestraint": {
+        "petCards": [
+          "The Monumental Facade",
+          "Irma, Part-Time Mutant",
+          "The Eternity Elevator",
+          "Tyrite Sanctum"
+        ],
+        "restraintNotes": [
+          "Omits generic mono-blue draw and free-counter staples like Rhystic Study, Mystic Remora, Force of Will, and Force of Negation in favor of synergy-tied draw and protection.",
+          "Skips dense blue artifact/spell tutor chains (such as Mystical Tutor, Fabricate, or Whir of Invention) and compact library-empty win conditions like Thassa's Oracle.",
+          "Avoids mono-blue resource-denial locks such as Back to Basics, Winter Orb, or Stasis."
+        ],
+        "summary": "Despite a high-octane fast-mana and combo ceiling, the list shows clear thematic commitment to quirky counter-placement tools and deliberately leaves out several generic mono-blue goodstuff staples."
+      },
+      "manaFixingNote": null
+    },
+    "stream3": {
+      "hardFloor": 4,
+      "hardFloorLabel": "Bracket 4 (High-Power)",
+      "floorReasons": [
+        "6 Game Changers exceeds Bracket 3 cap of 3 (within Bracket 4 cap of 6).",
+        "3 Permanent Fast Mana Game Changers (Mana Vault, Mox Diamond, Mox Opal) — prohibited in Bracket 3 under Dec 14, 2026 rules.",
+        "3 definite 2-card combos (Pensive Professor + Iron Man, Armored Avenger; Pensive Professor + Lyla, Holographic Assistant) — prohibited in Bracket 3 under Dec 14, 2026 rules.",
+        "Found 2 extra-turn cards (Lighthouse Chronologist, Sage of Hours), triggering the Dec 2026 \"multiple additional turns\" intent check (Bracket 4+ floor)."
+      ],
+      "gameChangers": [
+        {
+          "name": "Mana Vault",
+          "category": "Permanent Fast Mana",
+          "isPermanentFastMana": true,
+          "source": "Dec 2026 List + Scryfall + Spellbook"
+        },
+        {
+          "name": "Mox Diamond",
+          "category": "Permanent Fast Mana",
+          "isPermanentFastMana": true,
+          "source": "Dec 2026 List + Scryfall + Spellbook"
+        },
+        {
+          "name": "Mox Opal",
+          "category": "Permanent Fast Mana",
+          "isPermanentFastMana": true,
+          "source": "Dec 2026 List + Scryfall + Spellbook"
+        },
+        {
+          "name": "Cyclonic Rift",
+          "category": "Disruption",
+          "isPermanentFastMana": false,
+          "source": "Dec 2026 List + Scryfall + Spellbook"
+        },
+        {
+          "name": "Fierce Guardianship",
+          "category": "Disruption",
+          "isPermanentFastMana": false,
+          "source": "Dec 2026 List + Scryfall + Spellbook"
+        },
+        {
+          "name": "Mana Drain",
+          "category": "Resource Advantage",
+          "isPermanentFastMana": false,
+          "source": "Dec 2026 List + Scryfall + Spellbook"
+        }
+      ],
+      "permanentFastManaCount": 3,
+      "totalGameChangerCount": 6,
+      "hasSolRing": true,
+      "combos": {
+        "twoCardDefinite": [
+          {
+            "id": "7414-7811",
+            "uses": [
+              "Pensive Professor",
+              "Iron Man, Armored Avenger"
+            ],
+            "produces": [
+              "Infinite card draw",
+              "Infinite draw triggers",
+              "Near-infinite +1/+1 counters on a creature"
+            ],
+            "manaNeeded": "",
+            "speed": 5,
+            "description": "Draw a card.\nIron Man triggers, putting a +1/+1 counter on Pensive Professor.\nPensive Professor triggers, causing you to draw a card.\nRepeat from step 2.",
+            "prerequisites": "You have a way to draw a card.",
+            "definitelyTwoCard": true,
+            "arguablyTwoCard": true,
+            "massLandDenial": false,
+            "extraTurn": false,
+            "lock": false
+          },
+          {
+            "id": "6822-7414",
+            "uses": [
+              "Pensive Professor",
+              "Lyla, Holographic Assistant"
+            ],
+            "produces": [
+              "Infinite card draw",
+              "Infinite draw triggers",
+              "Near-infinite +1/+1 counters on a creature"
+            ],
+            "manaNeeded": "",
+            "speed": 5,
+            "description": "Draw a card.\nLyla triggers, putting a +1/+1 counter on Pensive Professor.\nPensive Professor triggers, causing you to draw a card.\nRepeat from step 2.",
+            "prerequisites": "You have a way to draw a card.",
+            "definitelyTwoCard": true,
+            "arguablyTwoCard": true,
+            "massLandDenial": false,
+            "extraTurn": false,
+            "lock": false
+          },
+          {
+            "id": "2541-6822",
+            "uses": [
+              "Lyla, Holographic Assistant",
+              "Benthic Biomancer"
+            ],
+            "produces": [
+              "Infinite card draw",
+              "Infinite draw triggers",
+              "Near-infinite +1/+1 counters on a creature"
+            ],
+            "manaNeeded": "",
+            "speed": 5,
+            "description": "Draw a card.\nLyla triggers, putting a +1/+1 counter on Benthic Biomancer.\nBenthic Biomancer triggers, causing you to loot.\nRepeat from step 2.",
+            "prerequisites": "You have a way to draw a card.",
+            "definitelyTwoCard": true,
+            "arguablyTwoCard": true,
+            "massLandDenial": false,
+            "extraTurn": false,
+            "lock": false
+          }
+        ],
+        "twoCardArguable": [
+          {
+            "id": "1131-7873",
+            "uses": [
+              "Prologue to Phyresis",
+              "Expansion Algorithm"
+            ],
+            "produces": [
+              "Win the game"
+            ],
+            "manaNeeded": "{10}{U}{U}{U}",
+            "speed": 1,
+            "description": "Cast Prologue to Phyresis by paying {1}{U}, causing each opponent to get a poison counter and you to draw a card.\nCast Expansion Algorithm by paying {9}{U}{U}, proliferating nine times and causing each opponent to get nine poison counters.\nEach opponent loses the game due to having ten poison counters.",
+            "prerequisites": "Your library isn't empty.",
+            "definitelyTwoCard": false,
+            "arguablyTwoCard": true,
+            "massLandDenial": false,
+            "extraTurn": false,
+            "lock": false
+          }
+        ],
+        "threePlusCard": [],
+        "totalFound": 4,
+        "source": "estimate-bracket"
+      },
+      "massLandDenial": {
+        "flaggedCards": [],
+        "flaggedCombos": [],
+        "hasMLD": false
+      },
+      "extraTurns": {
+        "cards": [
+          "Lighthouse Chronologist",
+          "Sage of Hours"
+        ],
+        "comboExtraTurns": [],
+        "recursionPieceCount": 1,
+        "flagsMultipleIntent": true,
+        "recursionWarning": false,
+        "note": "Found 2 extra-turn cards (Lighthouse Chronologist, Sage of Hours), triggering the Dec 2026 \"multiple additional turns\" intent check (Bracket 4+ floor)."
+      },
+      "bannedCards": [],
+      "stats": {
+        "totalCards": 100,
+        "commanderCount": 1,
+        "nonLandCount": 65,
+        "landCount": 35,
+        "basicLandCount": 17,
+        "nonBasicLandCount": 18,
+        "tappedLandCount": 1,
+        "tappedLandRatio": 0.029,
+        "cleanFixingLandCount": 0,
+        "colorlessUtilityLandCount": 10,
+        "avgCmcNonLand": 2.05,
+        "avgCmcAll": 1.46,
+        "manaCurve": {
+          "0": 8,
+          "1": 10,
+          "2": 28,
+          "3": 11,
+          "4": 6,
+          "5": 2,
+          "6": 0,
+          "7+": 0
+        },
+        "typeBreakdown": {
+          "Creature": 33,
+          "Instant": 16,
+          "Sorcery": 1,
+          "Artifact": 31,
+          "Enchantment": 1,
+          "Planeswalker": 0,
+          "Battle": 0,
+          "Land": 35
+        },
+        "functionCounts": {
+          "ramp": 15,
+          "fastMana": 4,
+          "draw": 12,
+          "removal": 10,
+          "counterspell": 6,
+          "wipe": 1,
+          "tutor": 3,
+          "recursion": 0,
+          "protection": 5
+        }
+      }
+    }
+  },
+  "unresolvedCards": [],
+  "cardIndex": {
+    "Danny Pink": {
+      "manaCost": "{3}{U}",
+      "cmc": 4,
+      "typeLine": "Legendary Creature — Human Soldier Advisor",
+      "oracleText": "Mentor (Whenever this creature attacks, put a +1/+1 counter on target attacking creature with lesser power.)\nCreatures you control have \"Whenever one or more counters are put on this creature for the first time each turn, draw a card.\"",
+      "imageUri": "https://cards.scryfall.io/normal/front/b/f/bf5e0a50-304c-4b3f-b5f7-1ca1213c0282.jpg?1783914672",
+      "tags": [
+        "draw"
+      ]
+    },
+    "Agatha's Soul Cauldron": {
+      "manaCost": "{2}",
+      "cmc": 2,
+      "typeLine": "Legendary Artifact",
+      "oracleText": "You may spend mana as though it were mana of any color to activate abilities of creatures you control.\nCreatures you control with +1/+1 counters on them have all activated abilities of all creature cards exiled with Agatha's Soul Cauldron.\n{T}: Exile target card from a graveyard. When a creature card is exiled this way, put a +1/+1 counter on target creature you control.",
+      "imageUri": "https://cards.scryfall.io/normal/front/0/1/019b51b0-e5c6-4208-922b-7736686dddcd.jpg?1783915059",
+      "tags": []
+    },
+    "An Offer You Can't Refuse": {
+      "manaCost": "{U}",
+      "cmc": 1,
+      "typeLine": "Instant",
+      "oracleText": "Counter target noncreature spell. Its controller creates two Treasure tokens. (They're artifacts with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+      "imageUri": "https://cards.scryfall.io/normal/front/a/8/a829747f-cf9b-4d81-ba66-9f0630ed4565.jpg?1783909078",
+      "tags": [
+        "counterspell",
+        "removal"
+      ]
+    },
+    "Arcane Signet": {
+      "manaCost": "{2}",
+      "cmc": 2,
+      "typeLine": "Artifact",
+      "oracleText": "{T}: Add one mana of any color in your commander's color identity.",
+      "imageUri": "https://cards.scryfall.io/normal/front/c/6/c6b6117c-faab-4bbb-b851-07bd8061ef03.jpg?1789644435",
+      "tags": [
+        "ramp"
+      ]
+    },
+    "Arcbound Ravager": {
+      "manaCost": "{2}",
+      "cmc": 2,
+      "typeLine": "Artifact Creature — Beast",
+      "oracleText": "Sacrifice an artifact: Put a +1/+1 counter on this creature.\nModular 1 (This creature enters with a +1/+1 counter on it. When it dies, you may put its +1/+1 counters on target artifact creature.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/c/0/c0c33a92-5621-40b4-a3a2-b67893edbc01.jpg?1783939963",
+      "tags": []
+    },
+    "Astral Cornucopia": {
+      "manaCost": "{X}{X}{X}",
+      "cmc": 0,
+      "typeLine": "Artifact",
+      "oracleText": "This artifact enters with X charge counters on it.\n{T}: Choose a color. Add one mana of that color for each charge counter on this artifact.",
+      "imageUri": "https://cards.scryfall.io/normal/front/1/5/15175742-11ae-4819-a5bd-412084b0b686.jpg?1783903744",
+      "tags": []
+    },
+    "Benthic Biomancer": {
+      "manaCost": "{U}",
+      "cmc": 1,
+      "typeLine": "Creature — Merfolk Wizard Mutant",
+      "oracleText": "{1}{U}: Adapt 1. (If this creature has no +1/+1 counters on it, put a +1/+1 counter on it.)\nWhenever one or more +1/+1 counters are put on this creature, draw a card, then discard a card.",
+      "imageUri": "https://cards.scryfall.io/normal/front/b/8/b83dd3a5-d9cc-470d-a9d0-bf9d270e9eb6.jpg?1783913890",
+      "tags": [
+        "draw"
+      ]
+    },
+    "Cephalid Coliseum": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "{T}: Add {U}. This land deals 1 damage to you.\nThreshold — {U}, {T}, Sacrifice this land: Target player draws three cards, then discards three cards. Activate only if there are seven or more cards in your graveyard.",
+      "imageUri": "https://cards.scryfall.io/normal/front/0/3/03b9c9ed-fb6f-4f8d-bb1d-7999dec4245c.jpg?1783906997",
+      "tags": []
+    },
+    "Chasm Skulker": {
+      "manaCost": "{2}{U}",
+      "cmc": 3,
+      "typeLine": "Creature — Squid Horror",
+      "oracleText": "Whenever you draw a card, put a +1/+1 counter on this creature.\nWhen this creature dies, create X 1/1 blue Squid creature tokens with islandwalk, where X is the number of +1/+1 counters on this creature. (They can't be blocked as long as defending player controls an Island.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/7/9/794e01e7-430c-43cf-ba2b-1028cd088148.jpg?1783917173",
+      "tags": [
+        "draw"
+      ]
+    },
+    "Crystalline Crawler": {
+      "manaCost": "{4}",
+      "cmc": 4,
+      "typeLine": "Artifact Creature — Construct",
+      "oracleText": "Converge — This creature enters with a +1/+1 counter on it for each color of mana spent to cast it.\nRemove a +1/+1 counter from this creature: Add one mana of any color.\n{T}: Put a +1/+1 counter on this creature.",
+      "imageUri": "https://cards.scryfall.io/normal/front/3/1/312fab72-52f7-4b65-a493-6d4359e292b1.jpg?1783906022",
+      "tags": []
+    },
+    "Cyclonic Rift": {
+      "manaCost": "{1}{U}",
+      "cmc": 2,
+      "typeLine": "Instant",
+      "oracleText": "Return target nonland permanent you don't control to its owner's hand.\nOverload {6}{U} (You may cast this spell for its overload cost. If you do, change \"target\" in its text to \"each.\")",
+      "imageUri": "https://cards.scryfall.io/normal/front/d/f/dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe.jpg?1783913339",
+      "tags": [
+        "wipe"
+      ]
+    },
+    "Data, New Life": {
+      "manaCost": "{1}{U}",
+      "cmc": 2,
+      "typeLine": "Legendary Artifact Creature — Android Scientist",
+      "oracleText": "Whenever you draw a card, put a +1/+1 counter on Data.",
+      "imageUri": "https://cards.scryfall.io/normal/front/9/6/96b7e757-c64d-48c8-bd9c-caad5f3c78fb.jpg?1792753877",
+      "tags": [
+        "draw"
+      ]
+    },
+    "Dreamtide Whale": {
+      "manaCost": "{2}{U}",
+      "cmc": 3,
+      "typeLine": "Creature — Whale",
+      "oracleText": "Vanishing 2 (This creature enters with two time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)\nWhenever a player casts their second spell each turn, proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/f/d/fd7dc03e-2a61-482a-b7eb-6cdb7f375fd8.jpg?1783911291",
+      "tags": []
+    },
+    "Etherium Sculptor": {
+      "manaCost": "{1}{U}",
+      "cmc": 2,
+      "typeLine": "Artifact Creature — Vedalken Artificer",
+      "oracleText": "Artifact spells you cast cost {1} less to cast.",
+      "imageUri": "https://cards.scryfall.io/normal/front/b/0/b0556f20-1ea8-4ab5-9a09-dec9959f017b.jpg?1783906043",
+      "tags": [
+        "ramp"
+      ]
+    },
+    "Everflowing Chalice": {
+      "manaCost": "{0}",
+      "cmc": 0,
+      "typeLine": "Artifact",
+      "oracleText": "Multikicker {2} (You may pay an additional {2} any number of times as you cast this spell.)\nThis artifact enters with a charge counter on it for each time it was kicked.\n{T}: Add {C} for each charge counter on this artifact.",
+      "imageUri": "https://cards.scryfall.io/normal/front/e/4/e4ed0052-d6dd-4f69-8313-10863baefac9.jpg?1783906021",
+      "tags": [
+        "ramp"
+      ]
+    },
+    "Expansion Algorithm": {
+      "manaCost": "{X}{U}{U}",
+      "cmc": 2,
+      "typeLine": "Sorcery",
+      "oracleText": "Proliferate X times. (To proliferate, choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/e/f/ef261999-1c18-46f3-bbd6-72911e14328f.jpg?1783903861",
+      "tags": []
+    },
+    "Experimental Augury": {
+      "manaCost": "{1}{U}",
+      "cmc": 2,
+      "typeLine": "Instant",
+      "oracleText": "Look at the top three cards of your library. Put one of them into your hand and the rest on the bottom of your library in any order. Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/8/b/8b817b17-27cf-4f6b-baf2-4c4dbb3e71d1.jpg?1783906043",
+      "tags": []
+    },
+    "Fierce Guardianship": {
+      "manaCost": "{2}{U}",
+      "cmc": 3,
+      "typeLine": "Instant",
+      "oracleText": "If you control a commander, you may cast this spell without paying its mana cost.\nCounter target noncreature spell.",
+      "imageUri": "https://cards.scryfall.io/normal/front/f/7/f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc.jpg?1783915698",
+      "tags": [
+        "counterspell",
+        "removal",
+        "protection"
+      ]
+    },
+    "Flesh Duplicate": {
+      "manaCost": "{U}{U}",
+      "cmc": 2,
+      "typeLine": "Creature — Shapeshifter Rebel",
+      "oracleText": "You may have this creature enter as a copy of any creature on the battlefield, except it has vanishing 3 if that creature doesn't have vanishing. (A permanent with vanishing 3 enters with three time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/5/1/512e9bd2-77b9-4c1c-8d30-e6249dbd930e.jpg?1783914670",
+      "tags": []
+    },
+    "Flux Channeler": {
+      "manaCost": "{2}{U}",
+      "cmc": 3,
+      "typeLine": "Creature — Human Wizard",
+      "oracleText": "Whenever you cast a noncreature spell, proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/3/c/3c520263-6bad-4521-ba9e-192ca8223b07.jpg?1783915442",
+      "tags": []
+    },
+    "Hangarback Walker": {
+      "manaCost": "{X}{X}",
+      "cmc": 0,
+      "typeLine": "Artifact Creature — Construct",
+      "oracleText": "This creature enters with X +1/+1 counters on it.\nWhen this creature dies, create a 1/1 colorless Thopter artifact creature token with flying for each +1/+1 counter on this creature.\n{1}, {T}: Put a +1/+1 counter on this creature.",
+      "imageUri": "https://cards.scryfall.io/normal/front/c/c/cc387ccf-f746-4855-81e5-64f5a5e0fdda.jpg?1783903740",
+      "tags": []
+    },
+    "Hydroelectric Specimen // Hydroelectric Laboratory": {
+      "manaCost": "{2}{U}",
+      "cmc": 3,
+      "typeLine": "Creature — Weird // Land",
+      "oracleText": "Hydroelectric Specimen: Flash\nWhen this creature enters, you may change the target of target instant or sorcery spell with a single target to this creature.\n//\nHydroelectric Laboratory: As this land enters, you may pay 3 life. If you don't, it enters tapped.\n{T}: Add {U}.",
+      "imageUri": "https://cards.scryfall.io/normal/front/8/6/8689ecd7-e9a6-458b-99d2-6dbaca527f00.jpg?1783911234",
+      "tags": [
+        "ramp"
+      ]
+    },
+    "Hydroelectric Specimen": {
+      "manaCost": "{2}{U}",
+      "cmc": 3,
+      "typeLine": "Creature — Weird // Land",
+      "oracleText": "Hydroelectric Specimen: Flash\nWhen this creature enters, you may change the target of target instant or sorcery spell with a single target to this creature.\n//\nHydroelectric Laboratory: As this land enters, you may pay 3 life. If you don't, it enters tapped.\n{T}: Add {U}.",
+      "imageUri": "https://cards.scryfall.io/normal/front/8/6/8689ecd7-e9a6-458b-99d2-6dbaca527f00.jpg?1783911234",
+      "tags": [
+        "ramp"
+      ]
+    },
+    "Inexorable Tide": {
+      "manaCost": "{3}{U}{U}",
+      "cmc": 5,
+      "typeLine": "Enchantment",
+      "oracleText": "Whenever you cast a spell, proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/4/0/40441345-23ca-47e4-b349-bd13d986e41e.jpg?1783938420",
+      "tags": []
+    },
+    "Inkmoth Nexus": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "{T}: Add {C}.\n{1}: This land becomes a 1/1 Phyrexian Blinkmoth artifact creature with flying and infect until end of turn. It's still a land. (It deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/e/c/ec50c1c3-885e-47d3-ada7-cc0edbf09df1.jpg?1783941359",
+      "tags": [
+        "colorless_utility_land"
+      ]
+    },
+    "Inventors' Fair": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Legendary Land",
+      "oracleText": "At the beginning of your upkeep, if you control three or more artifacts, you gain 1 life.\n{T}: Add {C}.\n{4}, {T}, Sacrifice Inventors' Fair: Search your library for an artifact card, reveal it, put it into your hand, then shuffle. Activate only if you control three or more artifacts.",
+      "imageUri": "https://cards.scryfall.io/normal/front/2/7/275471e3-ded1-40ac-91ef-369dce5764d9.jpg?1783937144",
+      "tags": [
+        "colorless_utility_land",
+        "tutor"
+      ]
+    },
+    "Irma, Part-Time Mutant": {
+      "manaCost": "{2}{U}",
+      "cmc": 3,
+      "typeLine": "Legendary Creature — Human Mutant Shapeshifter",
+      "oracleText": "At the beginning of combat on your turn, Irma becomes a copy of up to one other target creature you control, except her name is Irma, Part-Time Mutant and she has this ability. Then put a +1/+1 counter on her.",
+      "imageUri": "https://cards.scryfall.io/normal/front/c/3/c3128529-4ccd-4809-8388-03f7faa0eabe.jpg?1783904172",
+      "tags": []
+    },
+    "Iron Man, Armored Avenger": {
+      "manaCost": "{3}{U}",
+      "cmc": 4,
+      "typeLine": "Legendary Artifact Creature — Human Hero",
+      "oracleText": "Flying\nWhenever you draw a card, put a +1/+1 counter on target creature.\nWhenever Iron Man attacks, other attacking modified creatures gain flying until end of turn. (Equipment, Auras you control, and counters are modifications.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/9/4/94af0633-59c6-4893-ab44-232d37573dde.jpg?1783903295",
+      "tags": [
+        "draw"
+      ]
+    },
+    "Iron Spider, Stark Upgrade": {
+      "manaCost": "{3}",
+      "cmc": 3,
+      "typeLine": "Legendary Artifact Creature — Spider Hero",
+      "oracleText": "Vigilance\n{T}: Put a +1/+1 counter on each artifact creature and/or Vehicle you control.\n{2}, Remove two +1/+1 counters from among artifacts you control: Draw a card.",
+      "imageUri": "https://cards.scryfall.io/normal/front/8/d/8da5f34e-7f40-406a-88d2-bb1e3ed25200.jpg?1783905305",
+      "tags": [
+        "draw"
+      ]
+    },
+    "Island": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Basic Land — Island",
+      "oracleText": "({T}: Add {U}.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/1/3/1335d293-3dd2-4f13-bd2c-22181f4528ee.jpg?1791578424",
+      "tags": []
+    },
+    "Karn's Bastion": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "{T}: Add {C}.\n{4}, {T}: Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/2/2/22017ec2-3552-4865-af76-dba042b141f5.jpg?1783906011",
+      "tags": [
+        "colorless_utility_land"
+      ]
+    },
+    "Lady Octopus, Inspired Inventor": {
+      "manaCost": "{U}",
+      "cmc": 1,
+      "typeLine": "Legendary Creature — Human Scientist Villain",
+      "oracleText": "Whenever you draw your first or second card each turn, put an ingenuity counter on Lady Octopus.\n{T}: You may cast an artifact spell from your hand with mana value less than or equal to the number of ingenuity counters on Lady Octopus without paying its mana cost.",
+      "imageUri": "https://cards.scryfall.io/normal/front/8/c/8c5f360b-f9a0-46e0-9e8b-58e5b4b0389e.jpg?1783905354",
+      "tags": []
+    },
+    "Lazotep Plating": {
+      "manaCost": "{1}{U}",
+      "cmc": 2,
+      "typeLine": "Instant",
+      "oracleText": "Amass Zombies 1. (Put a +1/+1 counter on an Army you control. It's also a Zombie. If you don't control an Army, create a 0/0 black Zombie Army creature token first.)\nYou and permanents you control gain hexproof until end of turn. (You and they can't be the targets of spells or abilities your opponents control.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/f/0/f03b5405-6016-405b-a504-a454731b9276.jpg?1783933460",
+      "tags": [
+        "protection"
+      ]
+    },
+    "Ledger Shredder": {
+      "manaCost": "{1}{U}",
+      "cmc": 2,
+      "typeLine": "Creature — Bird Advisor",
+      "oracleText": "Flying\nWhenever a player casts their second spell each turn, this creature connives. (Draw a card, then discard a card. If you discarded a nonland card, put a +1/+1 counter on this creature.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/7/e/7ea4b5bc-18a4-45db-a56a-ab3f8bd2fb0d.jpg?1783923147",
+      "tags": []
+    },
+    "Liberator, Urza's Battlethopter": {
+      "manaCost": "{3}",
+      "cmc": 3,
+      "typeLine": "Legendary Artifact Creature — Thopter",
+      "oracleText": "Flash\nFlying\nYou may cast colorless spells and artifact spells as though they had flash.\nWhenever you cast a spell, if the amount of mana spent to cast that spell is greater than Liberator's power, put a +1/+1 counter on Liberator.",
+      "imageUri": "https://cards.scryfall.io/normal/front/c/3/c31e6768-bcab-43c4-bfc1-76e961689ae9.jpg?1783920018",
+      "tags": []
+    },
+    "Lieutenant Commander Data": {
+      "manaCost": "{2}{U}",
+      "cmc": 3,
+      "typeLine": "Legendary Artifact Creature — Android Scientist",
+      "oracleText": "Whenever a player casts a noncreature spell, put a +1/+1 counter on Lieutenant Commander Data.\n{1}, Remove three counters from among creatures you control: Draw a card.",
+      "imageUri": "https://cards.scryfall.io/normal/front/c/6/c6d5da51-6c74-4dd5-a532-cf4c2a7b601c.jpg?1792508182",
+      "tags": [
+        "draw"
+      ]
+    },
+    "Lighthouse Chronologist": {
+      "manaCost": "{1}{U}",
+      "cmc": 2,
+      "typeLine": "Creature — Human Wizard",
+      "oracleText": "Level up {U} ({U}: Put a level counter on this. Level up only as a sorcery.)\nLEVEL 4-6\n2/4\nLEVEL 7+\n3/5\nAt the beginning of each end step, if it's not your turn, take an extra turn after this one.",
+      "imageUri": "https://cards.scryfall.io/normal/front/3/0/3087f7e7-9163-45b5-907d-7667c1075a74.jpg?1783941994",
+      "tags": [
+        "extra_turn"
+      ]
+    },
+    "Liquimetal Torque": {
+      "manaCost": "{2}",
+      "cmc": 2,
+      "typeLine": "Artifact",
+      "oracleText": "{T}: Add {C}.\n{T}: Target nonland permanent becomes an artifact in addition to its other types until end of turn.",
+      "imageUri": "https://cards.scryfall.io/normal/front/1/3/13c6101a-da40-4785-8ccb-4e779bbbdb55.jpg?1783926804",
+      "tags": [
+        "ramp"
+      ]
+    },
+    "Lost Jitte": {
+      "manaCost": "{1}",
+      "cmc": 1,
+      "typeLine": "Legendary Artifact — Equipment",
+      "oracleText": "Whenever equipped creature deals combat damage, put a charge counter on Lost Jitte.\nRemove a charge counter from Lost Jitte: Choose one —\n• Untap target land.\n• Target creature can't block this turn.\n• Put a +1/+1 counter on equipped creature.\nEquip {1}",
+      "imageUri": "https://cards.scryfall.io/normal/front/c/9/c936504c-4e90-408f-ba98-0fb8c0378471.jpg?1783911996",
+      "tags": []
+    },
+    "Lyla, Holographic Assistant": {
+      "manaCost": "{3}{U}",
+      "cmc": 4,
+      "typeLine": "Legendary Artifact Creature — Illusion Advisor",
+      "oracleText": "Whenever you draw a card, put a +1/+1 counter on target creature.",
+      "imageUri": "https://cards.scryfall.io/normal/front/2/6/26ea86d7-34f8-4358-8fdf-a18e53397755.jpg?1783905375",
+      "tags": [
+        "draw"
+      ]
+    },
+    "Malcolm, Alluring Scoundrel": {
+      "manaCost": "{1}{U}",
+      "cmc": 2,
+      "typeLine": "Legendary Creature — Siren Pirate",
+      "oracleText": "Flash\nFlying\nWhenever Malcolm deals combat damage to a player, put a chorus counter on it. Draw a card, then discard a card. If there are four or more chorus counters on Malcolm, you may cast the discarded card without paying its mana cost.",
+      "imageUri": "https://cards.scryfall.io/normal/front/1/9/19d6834d-afa3-4747-a62d-0654f4d9729f.jpg?1783913793",
+      "tags": []
+    },
+    "Mana Drain": {
+      "manaCost": "{U}{U}",
+      "cmc": 2,
+      "typeLine": "Instant",
+      "oracleText": "Counter target spell. At the beginning of your next main phase, add an amount of {C} equal to that spell's mana value.",
+      "imageUri": "https://cards.scryfall.io/normal/front/3/c/3c429c40-2389-41e5-8681-4bb274e25eba.jpg?1797246727",
+      "tags": [
+        "counterspell",
+        "removal"
+      ]
+    },
+    "Mana Vault": {
+      "manaCost": "{1}",
+      "cmc": 1,
+      "typeLine": "Artifact",
+      "oracleText": "This artifact doesn't untap during your untap step.\nAt the beginning of your upkeep, you may pay {4}. If you do, untap this artifact.\nAt the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you.\n{T}: Add {C}{C}{C}.",
+      "imageUri": "https://cards.scryfall.io/normal/front/c/1/c1a31d52-a407-4ded-bfca-cc812f11afa0.jpg?1783921790",
+      "tags": [
+        "fast_mana",
+        "ramp"
+      ]
+    },
+    "Marketback Walker": {
+      "manaCost": "{X}{X}",
+      "cmc": 0,
+      "typeLine": "Artifact Creature — Construct",
+      "oracleText": "This creature enters with X +1/+1 counters on it.\n{4}: Put a +1/+1 counter on this creature.\nWhen this creature dies, draw a card for each +1/+1 counter on it.",
+      "imageUri": "https://cards.scryfall.io/normal/front/c/2/c2152030-6007-493f-a616-545723a00249.jpg?1783907848",
+      "tags": []
+    },
+    "Mox Diamond": {
+      "manaCost": "{0}",
+      "cmc": 0,
+      "typeLine": "Artifact",
+      "oracleText": "If this artifact would enter, you may discard a land card instead. If you do, put this artifact onto the battlefield. If you don't, put it into its owner's graveyard.\n{T}: Add one mana of any color.",
+      "imageUri": "https://cards.scryfall.io/normal/front/b/f/bf9fecfd-d122-422f-bd0a-5bf69b434dfe.jpg?1783938445",
+      "tags": [
+        "fast_mana",
+        "ramp"
+      ]
+    },
+    "Mox Opal": {
+      "manaCost": "{0}",
+      "cmc": 0,
+      "typeLine": "Legendary Artifact",
+      "oracleText": "Metalcraft — {T}: Add one mana of any color. Activate only if you control three or more artifacts.",
+      "imageUri": "https://cards.scryfall.io/normal/front/5/6/56001a36-126b-4c08-af98-a6cc4d84210e.jpg?1797246675",
+      "tags": [
+        "fast_mana",
+        "ramp"
+      ]
+    },
+    "Muddle the Mixture": {
+      "manaCost": "{U}{U}",
+      "cmc": 2,
+      "typeLine": "Instant",
+      "oracleText": "Counter target instant or sorcery spell.\nTransmute {1}{U}{U} ({1}{U}{U}, Discard this card: Search your library for a card with the same mana value as this card, reveal it, put it into your hand, then shuffle. Transmute only as a sorcery.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/e/6/e69d760c-48fb-4e7f-8611-547b0c22928c.jpg?1783913334",
+      "tags": [
+        "counterspell",
+        "removal",
+        "tutor"
+      ]
+    },
+    "Mystic Sanctuary": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land — Island",
+      "oracleText": "({T}: Add {U}.)\nThis land enters tapped unless you control three or more other Islands.\nWhen this land enters untapped, you may put target instant or sorcery card from your graveyard on top of your library.",
+      "imageUri": "https://cards.scryfall.io/normal/front/4/c/4cd86997-d7b9-4b5b-9488-11f5c679e4d3.jpg?1783903726",
+      "tags": []
+    },
+    "Nesting Grounds": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "{T}: Add {C}.\n{1}, {T}: Move a counter from target permanent you control onto a second target permanent. Activate only as a sorcery.",
+      "imageUri": "https://cards.scryfall.io/normal/front/c/2/c25ad164-4076-496d-833c-d607391b1ac8.jpg?1783904523",
+      "tags": [
+        "colorless_utility_land"
+      ]
+    },
+    "Nykthos, Shrine to Nyx": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Legendary Land",
+      "oracleText": "{T}: Add {C}.\n{2}, {T}: Choose a color. Add an amount of mana of that color equal to your devotion to that color. (Your devotion to a color is the number of mana symbols of that color in the mana costs of permanents you control.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/8/3/834b27a0-dfd7-4f96-8cde-cacac4b24acc.jpg?1783939713",
+      "tags": [
+        "colorless_utility_land"
+      ]
+    },
+    "Ornithopter of Paradise": {
+      "manaCost": "{2}",
+      "cmc": 2,
+      "typeLine": "Artifact Creature — Thopter",
+      "oracleText": "Flying\n{T}: Add one mana of any color.",
+      "imageUri": "https://cards.scryfall.io/normal/front/3/5/35e7c881-23a9-4703-b29f-a9e7a600e9e4.jpg?1783908822",
+      "tags": [
+        "ramp"
+      ]
+    },
+    "Otawara, Soaring City": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Legendary Land",
+      "oracleText": "{T}: Add {U}.\nChannel — {3}{U}, Discard this card: Return target artifact, creature, enchantment, or planeswalker to its owner's hand. This ability costs {1} less to activate for each legendary creature you control.",
+      "imageUri": "https://cards.scryfall.io/normal/front/4/8/486d7edc-d983-41f0-8b78-c99aecd72996.jpg?1783923816",
+      "tags": []
+    },
+    "Pensive Professor": {
+      "manaCost": "{1}{U}{U}",
+      "cmc": 3,
+      "typeLine": "Creature — Human Wizard",
+      "oracleText": "Increment (Whenever you cast a spell, if the amount of mana you spent is greater than this creature's power or toughness, put a +1/+1 counter on this creature.)\nWhenever one or more +1/+1 counters are put on this creature, draw a card.",
+      "imageUri": "https://cards.scryfall.io/normal/front/6/6/66d47940-84f9-4479-8562-45e5148435d4.jpg?1783903688",
+      "tags": [
+        "draw"
+      ]
+    },
+    "Pongify": {
+      "manaCost": "{U}",
+      "cmc": 1,
+      "typeLine": "Instant",
+      "oracleText": "Destroy target creature. It can't be regenerated. Its controller creates a 3/3 green Ape creature token.",
+      "imageUri": "https://cards.scryfall.io/normal/front/4/1/4131fa63-5afc-4b63-a4b4-f47b4bced87f.jpg?1783907100",
+      "tags": [
+        "removal"
+      ]
+    },
+    "Prologue to Phyresis": {
+      "manaCost": "{1}{U}",
+      "cmc": 2,
+      "typeLine": "Instant",
+      "oracleText": "Each opponent gets a poison counter.\nDraw a card.",
+      "imageUri": "https://cards.scryfall.io/normal/front/a/c/ac625f30-ed91-4b21-ada8-aaa5b2ad79b8.jpg?1783918058",
+      "tags": []
+    },
+    "Radstorm": {
+      "manaCost": "{3}{U}",
+      "cmc": 4,
+      "typeLine": "Instant",
+      "oracleText": "Storm (When you cast this spell, copy it for each spell cast before it this turn.)\nProliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/d/7/d778cdec-8fc7-4174-bae1-4c8e8ccdfab3.jpg?1783912412",
+      "tags": []
+    },
+    "Rapid Hybridization": {
+      "manaCost": "{U}",
+      "cmc": 1,
+      "typeLine": "Instant",
+      "oracleText": "Destroy target creature. It can't be regenerated. That creature's controller creates a 3/3 green Frog Lizard creature token.",
+      "imageUri": "https://cards.scryfall.io/normal/front/c/c/ccda5bda-5afd-4548-bd48-12c780bfa68b.jpg?1783903791",
+      "tags": [
+        "removal"
+      ]
+    },
+    "Reliquary Tower": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "You have no maximum hand size.\n{T}: Add {C}.",
+      "imageUri": "https://cards.scryfall.io/normal/front/e/2/e2a27742-08c1-4153-af7f-25a7a98f585e.jpg?1783903721",
+      "tags": [
+        "colorless_utility_land"
+      ]
+    },
+    "Ripples of Potential": {
+      "manaCost": "{1}{U}",
+      "cmc": 2,
+      "typeLine": "Instant",
+      "oracleText": "Proliferate, then choose any number of permanents you control that had a counter put on them this way. Those permanents phase out. (To proliferate, choose any number of permanents and/or players, then give each another counter of each kind already there. Treat phased-out permanents and anything attached to them as though they don't exist until their controller's next turn.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/8/e/8e724c6d-3922-406f-b9e6-e478e1039416.jpg?1783906041",
+      "tags": [
+        "protection"
+      ]
+    },
+    "Sage of Hours": {
+      "manaCost": "{1}{U}",
+      "cmc": 2,
+      "typeLine": "Creature — Human Wizard",
+      "oracleText": "Heroic — Whenever you cast a spell that targets this creature, put a +1/+1 counter on it.\nRemove all +1/+1 counters from this creature: For each five counters removed this way, take an extra turn after this one.",
+      "imageUri": "https://cards.scryfall.io/normal/front/8/c/8cb55caf-fc95-40dc-80af-5144f94333ee.jpg?1783939443",
+      "tags": [
+        "extra_turn"
+      ]
+    },
+    "Saiba Cryptomancer": {
+      "manaCost": "{1}{U}",
+      "cmc": 2,
+      "typeLine": "Creature — Moonfolk Ninja",
+      "oracleText": "Flash\nBackup 1 (When this creature enters, put a +1/+1 counter on target creature. If that's another creature, it gains the following ability until end of turn.)\nHexproof",
+      "imageUri": "https://cards.scryfall.io/normal/front/3/9/3934d535-740d-471a-bbf1-c3b26b1cd596.jpg?1783917025",
+      "tags": []
+    },
+    "Sapphire Medallion": {
+      "manaCost": "{2}",
+      "cmc": 2,
+      "typeLine": "Artifact",
+      "oracleText": "Blue spells you cast cost {1} less to cast.",
+      "imageUri": "https://cards.scryfall.io/normal/front/a/7/a77850b2-6478-449e-bdb9-5b92650e3504.jpg?1783911209",
+      "tags": [
+        "ramp"
+      ]
+    },
+    "Sea Gate Restoration // Sea Gate, Reborn": {
+      "manaCost": "{4}{U}{U}{U}",
+      "cmc": 7,
+      "typeLine": "Sorcery // Land",
+      "oracleText": "Sea Gate Restoration: Draw cards equal to the number of cards in your hand plus one. You have no maximum hand size for the rest of the game.\n//\nSea Gate, Reborn: As this land enters, you may pay 3 life. If you don't, it enters tapped.\n{T}: Add {U}.",
+      "imageUri": "https://cards.scryfall.io/normal/front/1/9/193071fe-180b-4d35-ba78-9c16675c29fc.jpg?1783929396",
+      "tags": [
+        "draw"
+      ]
+    },
+    "Sea Gate Restoration": {
+      "manaCost": "{4}{U}{U}{U}",
+      "cmc": 7,
+      "typeLine": "Sorcery // Land",
+      "oracleText": "Sea Gate Restoration: Draw cards equal to the number of cards in your hand plus one. You have no maximum hand size for the rest of the game.\n//\nSea Gate, Reborn: As this land enters, you may pay 3 life. If you don't, it enters tapped.\n{T}: Add {U}.",
+      "imageUri": "https://cards.scryfall.io/normal/front/1/9/193071fe-180b-4d35-ba78-9c16675c29fc.jpg?1783929396",
+      "tags": [
+        "draw"
+      ]
+    },
+    "Seat of the Synod": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Artifact Land",
+      "oracleText": "{T}: Add {U}.",
+      "imageUri": "https://cards.scryfall.io/normal/front/5/7/57a194b3-2899-4dee-977a-c77df0b94dfe.jpg?1783906005",
+      "tags": []
+    },
+    "Serum Snare": {
+      "manaCost": "{1}{U}",
+      "cmc": 2,
+      "typeLine": "Instant",
+      "oracleText": "Return target nonland permanent to its owner's hand. If that permanent had mana value 3 or less, proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/d/3/d326bff1-5370-4817-8370-6da87a061058.jpg?1783918057",
+      "tags": []
+    },
+    "Shuri, Wakandan Inventor": {
+      "manaCost": "{1}{U}",
+      "cmc": 2,
+      "typeLine": "Legendary Creature — Human Artificer Hero",
+      "oracleText": "Artifact spells you cast cost {1} less to cast.\n{1}, {T}: Target artifact you control becomes a copy of a second target artifact you control until end of turn, except it isn't legendary. Activate only as a sorcery.",
+      "imageUri": "https://cards.scryfall.io/normal/front/6/5/65005522-555e-4479-939c-be16e0262f6f.jpg?1783902952",
+      "tags": [
+        "ramp"
+      ]
+    },
+    "Silver Myr": {
+      "manaCost": "{2}",
+      "cmc": 2,
+      "typeLine": "Artifact Creature — Myr",
+      "oracleText": "{T}: Add {U}.",
+      "imageUri": "https://cards.scryfall.io/normal/front/3/e/3ebcc053-21c6-4708-b9fc-532e3749962f.jpg?1783923938",
+      "tags": [
+        "ramp"
+      ]
+    },
+    "Sink into Stupor // Soporific Springs": {
+      "manaCost": "{1}{U}{U}",
+      "cmc": 3,
+      "typeLine": "Instant // Land",
+      "oracleText": "Sink into Stupor: Return target spell or nonland permanent an opponent controls to its owner's hand.\n//\nSoporific Springs: As this land enters, you may pay 3 life. If you don't, it enters tapped.\n{T}: Add {U}.",
+      "imageUri": "https://cards.scryfall.io/normal/front/5/3/5358b87a-1a29-426d-b165-40c97da2c14d.jpg?1783911236",
+      "tags": []
+    },
+    "Sink into Stupor": {
+      "manaCost": "{1}{U}{U}",
+      "cmc": 3,
+      "typeLine": "Instant // Land",
+      "oracleText": "Sink into Stupor: Return target spell or nonland permanent an opponent controls to its owner's hand.\n//\nSoporific Springs: As this land enters, you may pay 3 life. If you don't, it enters tapped.\n{T}: Add {U}.",
+      "imageUri": "https://cards.scryfall.io/normal/front/5/3/5358b87a-1a29-426d-b165-40c97da2c14d.jpg?1783911236",
+      "tags": []
+    },
+    "Slip Out the Back": {
+      "manaCost": "{U}",
+      "cmc": 1,
+      "typeLine": "Instant",
+      "oracleText": "Put a +1/+1 counter on target creature. It phases out. (Treat it and anything attached to it as though they don't exist until its controller's next turn.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/d/9/d9d9fbbb-ed6c-45f7-a1d8-f9d29ae7930f.jpg?1783912552",
+      "tags": [
+        "protection"
+      ]
+    },
+    "Sol Ring": {
+      "manaCost": "{1}",
+      "cmc": 1,
+      "typeLine": "Artifact",
+      "oracleText": "{T}: Add {C}{C}.",
+      "imageUri": "https://cards.scryfall.io/normal/front/8/e/8ee443cc-e17a-493b-9c93-1f9e141a30e4.jpg?1789644446",
+      "tags": [
+        "fast_mana",
+        "ramp"
+      ]
+    },
+    "Spark Double": {
+      "manaCost": "{3}{U}",
+      "cmc": 4,
+      "typeLine": "Creature — Illusion",
+      "oracleText": "You may have this creature enter as a copy of a creature or planeswalker you control, except it enters with an additional +1/+1 counter on it if it's a creature, it enters with an additional loyalty counter on it if it's a planeswalker, and it isn't legendary.",
+      "imageUri": "https://cards.scryfall.io/normal/front/c/4/c41b9ba2-0006-4d8e-b600-efe81ff5e0cc.jpg?1783913330",
+      "tags": []
+    },
+    "Staff of Compleation": {
+      "manaCost": "{3}",
+      "cmc": 3,
+      "typeLine": "Artifact",
+      "oracleText": "{T}, Pay 1 life: Destroy target permanent you own.\n{T}, Pay 2 life: Add one mana of any color.\n{T}, Pay 3 life: Proliferate.\n{T}, Pay 4 life: Draw a card.\n{5}: Untap this artifact.",
+      "imageUri": "https://cards.scryfall.io/normal/front/0/c/0c475639-1368-4e29-adeb-8973e343bca5.jpg?1783907008",
+      "tags": [
+        "ramp",
+        "draw",
+        "removal"
+      ]
+    },
+    "Steel Overseer": {
+      "manaCost": "{2}",
+      "cmc": 2,
+      "typeLine": "Artifact Creature — Construct",
+      "oracleText": "{T}: Put a +1/+1 counter on each artifact creature you control.",
+      "imageUri": "https://cards.scryfall.io/normal/front/7/6/7601fbf2-916f-44b2-837a-201fd8304613.jpg?1783906018",
+      "tags": []
+    },
+    "Stonecoil Serpent": {
+      "manaCost": "{X}",
+      "cmc": 0,
+      "typeLine": "Artifact Creature — Snake",
+      "oracleText": "Reach, trample, protection from multicolored\nThis creature enters with X +1/+1 counters on it.",
+      "imageUri": "https://cards.scryfall.io/normal/front/4/9/4909ee20-f84e-480e-8215-78946cedf877.jpg?1783903736",
+      "tags": [
+        "protection"
+      ]
+    },
+    "Stubborn Denial": {
+      "manaCost": "{U}",
+      "cmc": 1,
+      "typeLine": "Instant",
+      "oracleText": "Counter target noncreature spell unless its controller pays {1}.\nFerocious — If you control a creature with power 4 or greater, counter that spell instead.",
+      "imageUri": "https://cards.scryfall.io/normal/front/6/f/6f8626c4-306f-4e9d-8840-2bb73fe87e87.jpg?1783939084",
+      "tags": [
+        "counterspell",
+        "removal"
+      ]
+    },
+    "Surge Conductor": {
+      "manaCost": "{3}",
+      "cmc": 3,
+      "typeLine": "Artifact Creature — Robot",
+      "oracleText": "Whenever another nontoken artifact you control enters, proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+      "imageUri": "https://cards.scryfall.io/normal/front/6/8/686c005b-39c8-4c6c-bf5a-462774f1d6d9.jpg?1783906062",
+      "tags": []
+    },
+    "The Eternity Elevator": {
+      "manaCost": "{5}",
+      "cmc": 5,
+      "typeLine": "Legendary Artifact — Spacecraft",
+      "oracleText": "{T}: Add {C}{C}{C}.\nStation (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)\n20+ | {T}: Add X mana of any one color, where X is the number of charge counters on The Eternity Elevator.",
+      "imageUri": "https://cards.scryfall.io/normal/front/1/b/1bb90ab9-43b9-4991-806a-0afc4d8caf5f.jpg?1783905919",
+      "tags": [
+        "ramp"
+      ]
+    },
+    "The Monumental Facade": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land — Sphere",
+      "oracleText": "This land enters with two oil counters on it.\n{T}: Add {C}.\n{T}, Remove an oil counter from this land: Put an oil counter on target artifact or creature you control. Activate only as a sorcery.",
+      "imageUri": "https://cards.scryfall.io/normal/front/d/6/d6785057-0d06-4f91-b45f-c05f7c4e2b19.jpg?1783917980",
+      "tags": [
+        "colorless_utility_land"
+      ]
+    },
+    "Thought Vessel": {
+      "manaCost": "{2}",
+      "cmc": 2,
+      "typeLine": "Artifact",
+      "oracleText": "You have no maximum hand size.\n{T}: Add {C}.",
+      "imageUri": "https://cards.scryfall.io/normal/front/6/e/6ec6a910-f6d0-4225-8b55-d329dc788c64.jpg?1783903209",
+      "tags": [
+        "ramp"
+      ]
+    },
+    "Tyrite Sanctum": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "{T}: Add {C}.\n{2}, {T}: Target legendary creature becomes a God in addition to its other types. Put a +1/+1 counter on it.\n{4}, {T}, Sacrifice this land: Put an indestructible counter on target God.",
+      "imageUri": "https://cards.scryfall.io/normal/front/2/7/27906645-7d43-4c18-a20b-8d683069351e.jpg?1783915371",
+      "tags": [
+        "colorless_utility_land"
+      ]
+    },
+    "Urza's Saga": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Enchantment Land — Urza's Saga",
+      "oracleText": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — This Saga gains \"{T}: Add {C}.\"\nII — This Saga gains \"{2}, {T}: Create a 0/0 colorless Construct artifact creature token with 'This token gets +1/+1 for each artifact you control.'\"\nIII — Search your library for an artifact card with mana cost {0} or {1}, put it onto the battlefield, then shuffle.",
+      "imageUri": "https://cards.scryfall.io/normal/front/c/1/c1e0f201-42cb-46a1-901a-65bb4fc18f6c.jpg?1783926791",
+      "tags": [
+        "colorless_utility_land",
+        "tutor"
+      ]
+    },
+    "Uthros, Titanic Godcore": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land — Planet",
+      "oracleText": "This land enters tapped.\n{T}: Add {U}.\nStation (Tap another creature you control: Put charge counters equal to its power on this Planet. Station only as a sorcery.)\n12+ | {U}, {T}: Add {U} for each artifact you control.",
+      "imageUri": "https://cards.scryfall.io/normal/front/1/1/11da39d6-cfa6-498d-91b1-11454cc7e5a3.jpg?1783905913",
+      "tags": [
+        "tapped_land"
+      ]
+    },
+    "Walking Ballista": {
+      "manaCost": "{X}{X}",
+      "cmc": 0,
+      "typeLine": "Artifact Creature — Construct",
+      "oracleText": "This creature enters with X +1/+1 counters on it.\n{4}: Put a +1/+1 counter on this creature.\nRemove a +1/+1 counter from this creature: It deals 1 damage to any target.",
+      "imageUri": "https://cards.scryfall.io/normal/front/5/2/5272436e-74f0-44c4-a291-ea8ebc3f1525.jpg?1783930088",
+      "tags": [
+        "removal"
+      ]
+    },
+    "War Room": {
+      "manaCost": "",
+      "cmc": 0,
+      "typeLine": "Land",
+      "oracleText": "{T}: Add {C}.\n{3}, {T}, Pay life equal to the number of colors in your commanders' color identity: Draw a card.",
+      "imageUri": "https://cards.scryfall.io/normal/front/0/7/0775b4be-881c-4832-8954-d961064315b6.jpg?1783903712",
+      "tags": [
+        "colorless_utility_land",
+        "draw"
+      ]
+    },
+    "Wild Unraveling": {
+      "manaCost": "{U}{U}",
+      "cmc": 2,
+      "typeLine": "Instant",
+      "oracleText": "As an additional cost to cast this spell, blight 2 or pay {1}. (To blight 2, put two -1/-1 counters on a creature you control.)\nCounter target spell.",
+      "imageUri": "https://cards.scryfall.io/normal/front/0/1/01522fec-9136-4fa6-91a3-370a8bb08b42.jpg?1783904474",
+      "tags": [
+        "counterspell",
+        "removal"
+      ]
+    }
+  }
+}

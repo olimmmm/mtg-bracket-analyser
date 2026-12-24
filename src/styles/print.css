@@ -1,0 +1,242 @@
+/* Clean, clutter-free Light Mode Print / PDF Report Stylesheet */
+
+.print-only-cube-img {
+  display: none;
+}
+
+@media print {
+  @page {
+    size: letter portrait;
+    margin: 14mm 14mm 16mm;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #181a1f !important;
+    font-size: 10.5pt !important;
+    line-height: 1.48 !important;
+  }
+
+  /* Strip all interactive / app / developer chrome */
+  .header-bar,
+  .cube-toolbar,
+  .inspector-shell,
+  .modal-backdrop,
+  .footer-bar,
+  .no-print,
+  .verdict-art-backdrop,
+  .verdict-scrim,
+  .deterministic-callout,
+  .cube-plot {
+    display: none !important;
+  }
+
+  .print-only-cube-img {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    max-height: 300px !important;
+    object-fit: contain !important;
+    margin: 0 auto !important;
+  }
+
+  .main-container {
+    max-width: 100% !important;
+    padding: 0 !important;
+    gap: 14px !important;
+  }
+
+  .verdict-banner,
+  .section-surface {
+    background: #ffffff !important;
+    border: 1px solid #d9d5cc !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+    padding: 16px 18px !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .verdict-content {
+    padding: 0 !important;
+    grid-template-columns: 1.55fr 0.85fr !important;
+    gap: 18px !important;
+  }
+
+  .verdict-deck-name {
+    font-size: 22pt !important;
+    color: #121418 !important;
+  }
+
+  .verdict-commanders,
+  .section-subtitle,
+  .prose-body,
+  .win-list,
+  .sub-axis-list,
+  .tension-detail,
+  .coord-axis-label,
+  .anchor-legend,
+  .mini-kv,
+  .secondary,
+  .muted {
+    color: #3f434c !important;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .verdict-tldr,
+  .prose-lead,
+  .kv-value,
+  .coord-vals,
+  .metric-num,
+  .mini-kv strong,
+  .tension-title,
+  .sub-axis-item strong,
+  .combo-details summary {
+    color: #15171c !important;
+  }
+
+  .section-kicker,
+  .sub-heading,
+  .kv-label,
+  .metric-lbl {
+    color: #6b655c !important;
+  }
+
+  .section-header {
+    margin-bottom: 12px !important;
+    padding-bottom: 8px !important;
+    border-bottom-color: #e3dfd7 !important;
+  }
+
+  .section-title {
+    font-size: 14.5pt !important;
+  }
+
+  .verdict-score-panel,
+  .coord-box,
+  .lens-column,
+  .synergy-item,
+  .focus-callout,
+  .metric-cell,
+  .gc-row,
+  .combo-details,
+  .curve-wrap,
+  .mini-kv,
+  .cube-canvas-wrap {
+    background: #faf9f6 !important;
+    border-color: #dedad0 !important;
+    box-shadow: none !important;
+  }
+
+  .cube-canvas-wrap {
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 8px !important;
+  }
+
+  .cube-layout {
+    grid-template-columns: 1.35fr 0.85fr !important;
+    gap: 14px !important;
+  }
+
+  .whimsy-panel,
+  .verdict-nuance {
+    background: #f8f5ee !important;
+    border-color: #d9c59d !important;
+    color: #23252a !important;
+  }
+
+  .card-chip {
+    background: #f1eee7 !important;
+    border-color: #d7d2c7 !important;
+    color: #1c1e24 !important;
+    font-size: 9pt !important;
+    padding: 2px 6px !important;
+  }
+
+  .tag-pill {
+    background: #eceae4 !important;
+    color: #363940 !important;
+  }
+
+  .tag-pill-fast {
+    background: #f7dada !important;
+    color: #8b2020 !important;
+  }
+
+  .gc-row-fast {
+    background: #fdf2f2 !important;
+    border-color: #e6b3b3 !important;
+  }
+
+  .range-track,
+  .diverging-track {
+    background: #e7e3db !important;
+  }
+
+  .diverging-normal-zone {
+    background: #f0ece3 !important;
+    border-left-color: #e3ded4 !important;
+    border-right-color: #e3ded4 !important;
+  }
+
+  .diverging-track-zone {
+    background: #e0dbd1 !important;
+  }
+
+  .diverging-centerline {
+    border-left-color: #b5afa4 !important;
+  }
+
+  .diverging-center-tick {
+    background: #9f998e !important;
+  }
+
+  .range-dot,
+  .diverging-dot {
+    border-color: #ffffff !important;
+  }
+
+  .diverging-diamond {
+    background: #ffffff !important;
+  }
+
+  .range-dot-ceiling {
+    background: #9f4616 !important;
+  }
+
+  .tension-item {
+    background: #faf8f4 !important;
+    border-color: #dfd9cd !important;
+  }
+
+  .lens-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+  }
+
+  .lens-column {
+    padding: 12px !important;
+    gap: 8px !important;
+  }
+
+  .identity-grid,
+  .audit-stats-grid,
+  .focus-callout {
+    gap: 14px !important;
+  }
+
+  /* Keep SVG mana curve legible on light background */
+  .curve-wrap svg text {
+    fill: #2c2f36 !important;
+  }
+}
